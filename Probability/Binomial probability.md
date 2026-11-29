@@ -70,7 +70,7 @@ Remember that “more than $k$” means $X>k$, while “at least $k$” means $X
 
 ## Mean and variance
 
-For $X\sim\operatorname{Binomial}(n,p)$, the expected number of successes is:
+For $X\sim\operatorname{Binomial}(n,p)$, the [[Expected value|expected]] number of successes is:
 
 $$
 \mathbb{E}[X]=np

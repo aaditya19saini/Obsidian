@@ -4,6 +4,8 @@ Even and odd functions describe two kinds of symmetry in a function's graph and 
 
 *(Throughout, we assume the domain is symmetric around $0$: whenever $x$ is in the domain, $-x$ is too.)*
 
+![[even_odd_functions.svg]]
+
 ## Even functions
 
 A function $f$ is **even** if flipping the sign of the input leaves the output unchanged:
@@ -70,7 +72,7 @@ $$
 $$
 
 **Why this matters in probability:**
-- For $Z \sim \mathcal{N}(0,1)$, the PDF $f_Z(z) = \frac{1}{\sqrt{2\pi}}e^{-z^2/2}$ is **even**, while $z$ is **odd**. Their product $z\,f_Z(z)$ is **odd** (and integrable), so:
+- For $Z \sim \mathcal{N}(0,1)$, the PDF $f_Z(z) = \frac{1}{\sqrt{2\pi}}e^{-z^2/2}$ is **even**, while $z$ is **odd**. Their product $z\,f_Z(z)$ is **odd** (and integrable), so the [[Expected value|expected value]] is:
   $$
   E[Z] = \int_{-\infty}^{\infty} z\,f_Z(z)\,dz = 0
   $$

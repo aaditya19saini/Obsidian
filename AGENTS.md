@@ -16,4 +16,5 @@ This repository is an Obsidian knowledge vault. Follow these rules across all se
 3. **Note style & formatting:**
    - Use clean Obsidian Markdown: `# Title`, `## Section` headings, inline LaTeX `$...$`, and display LaTeX `$$...$$` on its own lines.
    - Include intuition, definitions/formulas, worked examples, common mistakes, and a brief summary where helpful.
+   - Include graphs when visual intuition helps (functions, distributions, transformations, symmetry): prefer `desmos-graph` code blocks (using the installed `obsidian-desmos` plugin, with `left`/`right`/`top`/`bottom` bounds separated by `---` and LaTeX equations), or generated `.svg` images (`![[figure.svg]]`) when custom annotations or diagrams are needed.
    - Preserve existing content and style when editing existing notes.

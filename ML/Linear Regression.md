@@ -16,4 +16,4 @@ Linear regression is a foundational statistical method used to model the relatio
 4. **Normality:** Errors are normally distributed.
 
 ### Related Links
-[[Logistic Regression]] - [[Logistic Regression 1]] - [[Polynomial regression]] - [[Ridge Regression]] - [[Lasso Regression]] - [[Elastic Net]] - [[Softmax Regression]] - [[softmax regression 1]]
+[[Simple Linear Regression Math]] - [[normal equation]] - [[cost function]] - [[Root Mean Squared Error (RMSE)]] - [[Logistic Regression]] - [[Logistic Regression 1]] - [[Polynomial regression]] - [[Ridge Regression]] - [[Lasso Regression]] - [[Elastic Net]] - [[Softmax Regression]] - [[softmax regression 1]]

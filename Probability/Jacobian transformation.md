@@ -18,6 +18,8 @@ $$
 
 The determinant $|\det J_g(x)|$ measures that local volume scaling factor.
 
+![[jacobian_gaussian_scaling.svg]]
+
 ## General formula
 
 ### 1D monotonic transformation
@@ -138,4 +140,5 @@ $$
 - [[Independence]] — joint densities of independent continuous variables factor into products, as used in multivariate Gaussian and Box–Muller transforms.
 - [[Conditional probability]] — conditioning continuous variables uses joint and marginal densities, which transform via Jacobians under reparameterization.
 - [[Taylor series]] — the Jacobian matrix is the multivariate first-order linear term of a smooth map.
+- [[Expected value]] — computes moments like $E(Z^2)$ directly via LOTUS without needing the transformed PDF.
 - [[Binomial probability]] — discrete comparison where outcome probabilities map directly without a Jacobian volume factor.
