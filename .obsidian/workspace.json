@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "7e4f0050f16b8fb2",
+        "id": "e51374e6bf545066",
         "type": "tabs",
         "children": [
           {
-            "id": "7481b5902abc145e",
+            "id": "d9e730e63f267a66",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Hash Sets and Hash Maps.md",
-                "mode": "preview",
+                "file": "Probability/Monty Hall.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hash Sets and Hash Maps"
+              "title": "Monty Hall"
+            }
+          },
+          {
+            "id": "c569f3465427bc71",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/Jacobian transformation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Jacobian transformation"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -80,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -162,16 +176,6 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "f832a8a8f30054bf",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent Chat"
-            }
           }
         ],
         "currentTab": 4
@@ -190,15 +194,24 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "obsidian-git:Open Git source control": false,
-      "vscode-editor:Create Code File": false,
-      "copilot:Open Copilot Agent Chat": false
+      "vscode-editor:Create Code File": false
     }
   },
-  "active": "7481b5902abc145e",
+  "active": "c569f3465427bc71",
   "lastOpenFiles": [
+    "Probability/29-11-26.md",
+    "Probability/Monty Hall.md",
+    "Personal/2026-11-29.md",
+    "Personal/Untitled.md",
+    "Personal/Intuition.md",
+    "Personal/Pasted image 20261019155928.png",
+    "Simple linear regression.md",
+    "operating systems/OS.md",
+    "operating systems/Untitled.md",
+    "DSA/Hash Sets and Hash Maps.md",
+    "operating systems",
     "DSA/question/Encode and decode the strings.md",
     "DSA/Array Basics.md",
-    "DSA/Hash Sets and Hash Maps.md",
     "DSA/question/pat3.cpp",
     "DSA/question/pat2.cpp",
     "DSA/question/pat1.cpp",
@@ -217,24 +230,14 @@
     "DSA/question/patterns",
     "DSA/question/patterns.cpp~",
     "DSA/question/patterns.cpp",
-    "DSA/question",
     "Probability/2026-10-12.md",
     "Cpp/Classes and structs.md",
     "Probability/Binomial probability.md",
     "Probability/Conditional independence.md",
     "Probability/Conditional probability.md",
     "Probability/Geometric series.md",
-    "Probability/Independence.md",
-    "Probability/Independence and conditional independence.md",
-    "Probability/Monty Hall.md",
     "Probability/Pasted image 20261015225156.png",
-    "Personal/Intuition.md",
-    "Personal/Pasted image 20261019155928.png",
     "Probability/Pasted image 20261017173231.png",
-    "Probability/Taylor series.md",
-    "Projects/README.md",
-    "Probability/Probability.md",
-    "2026-09-27.md",
     "ML/Copilot_20260329_155235 1.png",
     "ML/Pasted image 20260413162835 1.png",
     "ML/Pasted image 20260328194858.png",

@@ -38,7 +38,7 @@ $$
 P(X=x,Y=y)=P(X=x)P(Y=y)
 $$
 
-for every possible pair of values $x$ and $y$. For continuous variables, the corresponding condition is that their joint density factors into the product of their marginal densities.
+for every possible pair of values $x$ and $y$. For continuous variables, the corresponding condition is that their joint density factors into the product of their marginal densities. When transforming independent continuous variables into new coordinates (such as polar coordinates for independent Gaussians), see [[Jacobian transformation]] for how the joint density scales.
 
 ## Multiple events
 
