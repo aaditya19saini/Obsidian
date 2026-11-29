@@ -71,7 +71,7 @@ $$
 \boxed{\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots}
 $$
 
-Notice that only odd powers appear because the even-order derivatives evaluate to zero at the origin.
+Notice that only odd powers appear because the even-order derivatives evaluate to zero at the origin (consistent with $\sin x$ being an odd function; see [[Even and odd functions]]).
 
 ## 4. Taylor series vs. Maclaurin series
 

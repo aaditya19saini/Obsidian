@@ -130,7 +130,7 @@ $$
 
 - **Forgetting the absolute value:** Density scaling uses $|\det J|$, never a signed determinant (densities cannot be negative).
 - **Inverted direction:** Using $|\det J_g|$ instead of $|\det J_{g^{-1}}| = \frac{1}{|\det J_g|}$ when writing $f_Y(y) = f_X(g^{-1}(y))\left|\det J_{g^{-1}}(y)\right|$. Always double-check with $f_Y(y)\,dy = f_X(x)\,dx$.
-- **Non-monotonic maps:** When $g$ is not one-to-one (for example $Y = Z^2$, where both $+\sqrt{y}$ and $-\sqrt{y}$ map to $y$), you must sum contributions across all preimages: $f_Y(y) = \sum_{x \in g^{-1}(y)} \frac{f_X(x)}{|g'(x)|}$.
+- **Non-monotonic maps:** When $g$ is not one-to-one (for example $Y = Z^2$, an even function—see [[Even and odd functions]]—where both $+\sqrt{y}$ and $-\sqrt{y}$ map to $y$), you must sum contributions across all preimages: $f_Y(y) = \sum_{x \in g^{-1}(y)} \frac{f_X(x)}{|g'(x)|}$.
 - **Ignoring support boundaries:** Always track the valid domain of $y$ (e.g., $y > 0$ for $Y = e^X$ or $r > 0$ in polar coordinates).
 
 ## Related notes

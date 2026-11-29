@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probability/Jacobian transformation.md",
+                "file": "Probability/Even and odd functions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Jacobian transformation"
+              "title": "Even and odd functions"
             }
           }
         ],
@@ -95,7 +95,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -199,6 +200,14 @@
   },
   "active": "c569f3465427bc71",
   "lastOpenFiles": [
+    "Probability/Geometric series.md",
+    "Probability/Even and odd functions.md",
+    "Probability/Conditional probability.md",
+    "Probability/Conditional independence.md",
+    "Probability/Jacobian transformation.md",
+    "Probability/Taylor series.md",
+    "BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
+    "BVP Portfolio AI Playbook Part 1 (1).pdf",
     "Probability/29-11-26.md",
     "Probability/Monty Hall.md",
     "Personal/2026-11-29.md",
@@ -228,14 +237,6 @@
     "DSA/question/pat2.cpp~",
     "DSA/question/pat2",
     "DSA/question/patterns",
-    "DSA/question/patterns.cpp~",
-    "DSA/question/patterns.cpp",
-    "Probability/2026-10-12.md",
-    "Cpp/Classes and structs.md",
-    "Probability/Binomial probability.md",
-    "Probability/Conditional independence.md",
-    "Probability/Conditional probability.md",
-    "Probability/Geometric series.md",
     "Probability/Pasted image 20261015225156.png",
     "Probability/Pasted image 20261017173231.png",
     "ML/Copilot_20260329_155235 1.png",
