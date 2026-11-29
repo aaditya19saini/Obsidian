@@ -96,7 +96,7 @@ $$
   $$
   E[XY] = E[X]\,E[Y]
   $$
-  (If they are dependent, this usually fails; the gap $E[XY] - E[X]E[Y]$ is $\operatorname{Cov}(X,Y)$.)
+  (If they are dependent, this usually fails; the gap $E[XY] - E[X]E[Y]$ is $\operatorname{Cov}(X,Y)$ — see [[Variance and Covariance]].)
 
 ## Common mistakes
 

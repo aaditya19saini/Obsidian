@@ -12,7 +12,7 @@ to a set of $n$ data points $\{(x_i, y_i)\}_{i=1}^n$ so that the predictions $\h
 
 ## 1. The Objective: Minimizing Squared Error
 
-For each point $(x_i, y_i)$, the prediction error (**residual**) is $e_i = y_i - \hat{y}_i = y_i - (b_0 + b_1 x_i)$. Rather than summing raw errors (where positive and negative errors cancel out), ordinary least squares minimizes the **Sum of Squared Errors (SSE)** (proportional to the MSE [[cost function]] in [[Linear Regression]]):
+For each point $(x_i, y_i)$, the prediction error (**residual**) is $e_i = y_i - \hat{y}_i = y_i - (b_0 + b_1 x_i)$. <span style="color:rgb(146, 208, 80)">Rather than summing raw errors (where positive and negative errors cancel out), ordinary least squares minimizes the <b>Sum of Squared Errors (SSE)</b> (proportional to the MSE [[cost function]] in [[Linear Regression]]):</span>
 
 $$
 S(b_0, b_1) = \sum_{i=1}^{n} \bigl(y_i - (b_0 + b_1 x_i)\bigr)^2
@@ -227,6 +227,7 @@ $$
 ---
 
 ## Related Notes
+- [[Variance and Covariance]]
 - [[Linear Regression]]
 - [[normal equation]]
 - [[cost function]]
