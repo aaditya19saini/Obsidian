@@ -6,7 +6,7 @@ This repository is an Obsidian knowledge vault. Follow these rules across all se
 
 1. **Always create a Markdown note when explaining something:**
    - Whenever the user asks you to explain a concept, topic, theorem, or technique, write a clear, self-contained `.md` file for it in the appropriate topic folder (for example, `Probability/`, or create/use the matching subject folder when operating from the vault root).
-   - Also provide a concise summary or answer in the chat and link to the created/updated note(s).
+   - Do **not** repeat or summarize the explanation in the chat unless the user explicitly asks for a chat response; just link to the created/updated note(s).
 
 2. **Keep the Obsidian graph connected:**
    - Before writing a new note, inspect the existing `.md` files in the target folder (and nearby relevant folders).

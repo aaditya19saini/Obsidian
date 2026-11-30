@@ -1,11 +1,11 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "",
   "showTags": true,
   "showAttachments": true,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "file:\"Linear regression\"",
@@ -38,14 +38,14 @@
   ],
   "collapse-display": true,
   "showArrow": false,
-  "textFadeMultiplier": -0.3,
-  "nodeSizeMultiplier": 1.18492723492724,
-  "lineSizeMultiplier": 2.52962577962578,
-  "collapse-forces": false,
-  "centerStrength": 0.68971477960242,
-  "repelStrength": 10.2459338414395,
-  "linkStrength": 0.450695372043687,
-  "linkDistance": 500,
-  "scale": 0.5741144673703074,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.06675571619392,
+  "lineSizeMultiplier": 2.20214504596527,
+  "collapse-forces": true,
+  "centerStrength": 0.364029229197769,
+  "repelStrength": 4.69867211440245,
+  "linkStrength": 0.0821874754459024,
+  "linkDistance": 192,
+  "scale": 0.38274297824687153,
   "close": true
 }
