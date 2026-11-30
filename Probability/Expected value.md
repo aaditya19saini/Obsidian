@@ -112,3 +112,4 @@ $$
 - [[Independence]] — needed for $E[XY] = E[X]E[Y]$, though not for linearity $E[X+Y] = E[X]+E[Y]$.
 - [[Binomial probability]] — discrete example where $\mathbb{E}[X] = np$.
 - [[Conditional probability]] — conditioning updates probabilities, leading to conditional expectation $E[X \mid A]$.
+- [[Taylor series]] — the $e^x$ series shows why Poisson probabilities sum to $1$ and gives $E[X]=\lambda$.
