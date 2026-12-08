@@ -21,11 +21,11 @@ Before binding a reference, it helps to separate the two value categories (intro
 
 People often say "the reference operator" for `&`, which causes confusion because **`&` does two completely different jobs** depending on whether it appears in a **declaration** or an **expression** (plus a third job as bitwise AND in [[Operators]]):
 
-| Context | Syntax | Official Role | What it does |
-| --- | --- | --- | --- |
-| **Type / declaration** | `int& ref{x};` | **Lvalue reference declarator** | Declares `ref` as an alias for an existing `int` (`x`). |
-| **Unary in an expression** | `&x` | **Address-of operator** | Returns a pointer (`int*`) containing the memory address of `x`. |
-| **Binary in an expression** | `a & b` | **Bitwise AND operator** | Performs bit-by-bit AND on two integer values. |
+| Context                     | Syntax         | Official Role                   | What it does                                                     |
+| --------------------------- | -------------- | ------------------------------- | ---------------------------------------------------------------- |
+| **Type / declaration**      | `int& ref{x};` | **Lvalue reference declarator** | Declares `ref` as an alias for an existing `int` (`x`).          |
+| **Unary in an expression**  | `&x`           | **Address-of operator**         | Returns a pointer (`int*`) containing the memory address of `x`. |
+| **Binary in an expression** | `a & b`        | **Bitwise AND operator**        | Performs bit-by-bit AND on two integer values.                   |
 
 **Quick test:** Look at where `&` sits.
 - Attached to a **type** in a variable or parameter declaration (`int& r`, `const std::string& s`) $\rightarrow$ **lvalue reference**.
@@ -38,6 +38,27 @@ int* ptr{&x};  // & is in an expression -> &x evaluates to the address of x
 ```
 
 Taking the address of `ref` gives the exact same address as `x`: `&ref == &x` is `true`.
+
+### What if `&` is "on the right"?
+
+Depending on what you mean by "to the right", three different things happen in C++:
+
+1. **On the right side of `=` (e.g., `int* ptr = &x;`):**
+   Here `&` is in an expression, so it is the **address-of operator** — it produces a pointer (`int*`) holding `x`'s memory address, **not** an lvalue reference.
+   ```cpp
+   int x{10};
+   int* ptr = &x; // OK: &x is an address (type int*)
+   // int y = &x; // compile error: cannot store an int* address in an int
+   ```
+
+2. **To the right of the space, next to the variable name (`int &ref = x;` vs. `int& ref = x;`):**
+   C++ ignores whitespace around `&`, so `int& ref{x};`, `int &ref{x};`, and `int & ref{x};` all mean the **exact same thing** — `ref` is an lvalue reference to `x`.
+   - Writing `int& ref` emphasizes that `ref`'s type is "reference to `int`".
+   - Writing `int &ref` matches C++'s actual grammar (the `&` binds to `ref`, not `int`), which makes `int &a = x, &b = y;` harder to misread than `int& a = x, b = y;`.
+
+3. **After a variable name in an expression (`x&`):**
+   There is **no postfix `&` operator** on variables in C++. Writing `x&;` is a syntax error (unless followed by a second operand like `x & y`, which is binary bitwise AND).
+   - *(Advanced exception in class methods: `void update() &;` puts `&` at the far right of a member function declaration. That is an **lvalue ref-qualifier**, meaning `update()` can only be called on an lvalue object, not a temporary.)*
 
 ---
 
