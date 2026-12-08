@@ -21,7 +21,7 @@ int scores[3]{80, 95, 72};
 std::cout << scores[0]; // first item
 ```
 
-Indexes start at zero; valid indexes here are 0, 1, and 2. Accessing outside the array's bounds is a bug. For most beginner programs, prefer `std::vector` when the number of elements can change.
+Indexes start at zero; valid indexes here are 0, 1, and 2. Accessing outside the array's bounds is a bug. Notice that `[3]` is what makes `scores` an array — without `[]`, `int x{80};` is just a single `int` (see [[Initialization]]). For most beginner programs, prefer `std::vector` when the number of elements can change.
 
 ## `std::vector`
 

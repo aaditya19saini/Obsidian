@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cpp/Pointers and references.md",
+                "file": "Cpp/Initialization.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pointers and references"
+              "title": "Initialization"
             }
           },
           {
@@ -239,6 +239,8 @@
   },
   "active": "9c32d4cbddcdce0d",
   "lastOpenFiles": [
+    "Cpp/Input and output.md",
+    "Cpp/Pointers and references.md",
     "ML/Gradient descent.md",
     "Cpp/Lvalue references and the reference operator.md",
     "Cpp/lvalue_reference_memory.svg",
@@ -279,8 +281,6 @@
     "Probability/Binomial probability.md",
     "Probability/2026-10-12.md",
     "Probability/29-11-26.md",
-    "Projects/Project Ideas.md",
-    "AGENTS.md",
     "Personal/Pasted image 20261019155928.png",
     "ML/Copilot_20260329_155235 1.png",
     "ML/Pasted image 20260413162835 1.png",
