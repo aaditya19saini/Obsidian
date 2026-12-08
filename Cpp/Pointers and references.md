@@ -42,4 +42,4 @@ Do not return a pointer or reference to a local variable: that variable stops ex
 
 For dynamic ownership, prefer standard library types such as `std::vector` and smart pointers (`std::unique_ptr`) over manually paired `new` and `delete`. Learn pointers gradually; many programs can use values and references without raw pointers.
 
-The symbol `&` also means bitwise AND in a different context. See [[Operators]] and [[Functions and scope]].
+The symbol `&` also means bitwise AND in a different context. See [[Lvalue references and the reference operator]], [[Operators]], and [[Functions and scope]].

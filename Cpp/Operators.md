@@ -30,7 +30,7 @@ Use `==` to compare values and `=` to assign a value.
 ## Other operators to recognize
 
 - `<<` and `>>` send/read values with streams such as `std::cout` and `std::cin`.
-- `&` can mean address-of or bitwise AND depending on context; `*` can mean multiplication or pointer dereference.
+- `&` can mean address-of, bitwise AND, or an lvalue reference declarator depending on context (see [[Lvalue references and the reference operator]]); `*` can mean multiplication or pointer dereference.
 - `.` accesses a member, such as `person.name`.
 - `?:` is the conditional operator; learn `if` first.
 

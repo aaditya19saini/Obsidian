@@ -5,4 +5,6 @@ Its an operator which allows for the value on the left to be changed to the valu
 - values of the right of teh assignment operator is r value
 $x=a+b$
 
+See [[Lvalue references and the reference operator]] for how lvalues and rvalues interact with references (`T&` and `const T&`).
+
 

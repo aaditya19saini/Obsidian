@@ -19,7 +19,7 @@ Use this folder as a revision guide. Read the notes in this order, and try the s
 13. [[Multiple source files]] — organizing and connecting program files
 14. [[Build and run]] — compiling and running a program
 
-[[Vectors]] has extra examples for `std::vector`. [[Narrowing conversions]] explains conversions that can lose information. [[Integer types and long long]] explains integer ranges.
+[[Vectors]] has extra examples for `std::vector`. [[Narrowing conversions]] explains conversions that can lose information. [[Integer types and long long]] explains integer ranges. [[Lvalue references and the reference operator]] dives into value categories, `T&` vs `const T&`, and the meanings of `&`.
 
 ## A useful way to practice
 
