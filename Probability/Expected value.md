@@ -29,14 +29,14 @@ y=x^2\cdot\frac{1}{\sqrt{2\pi}}e^{-\frac{x^2}{2}}|GREEN|
 ## Definition
 
 ### Discrete random variable
-For a discrete random variable $X$ (such as in [[Binomial probability]]):
+For a discrete random variable $X$ with [[Probability Mass Function (PMF)|PMF]] $P(X = x)$ (such as in [[Binomial probability]]):
 
 $$
 E[X] = \sum_{x} x \, P(X = x)
 $$
 
 ### Continuous random variable
-For a continuous random variable $X$ with probability density function $f_X(x)$:
+For a continuous random variable $X$ with [[Probability Density Function (PDF)|probability density function]] $f_X(x)$:
 
 $$
 E[X] = \int_{-\infty}^{\infty} x \, f_X(x)\,dx
@@ -74,7 +74,7 @@ Probability books and lectures mix several notations for expectation—here is h
 
 ## Expected value of a function (LOTUS)
 
-Notice that $\operatorname{Var}(Z) = E(Z^2) - (EZ)^2$ uses $E(Z^2)$. By the **Law of the Unconscious Statistician (LOTUS)**, you can compute $E[g(Z)]$ directly using $Z$'s PDF without first finding the PDF of $Y = g(Z)$ via a [[Jacobian transformation]]:
+Notice that $\operatorname{Var}(Z) = E(Z^2) - (EZ)^2$ uses $E(Z^2)$. By the **[[Law of the Unconscious Statistician (LOTUS)]]**, you can compute $E[g(Z)]$ directly using $Z$'s PDF without first finding the PDF of $Y = g(Z)$ via a [[Jacobian transformation]]:
 
 $$
 E[g(Z)] = \int_{-\infty}^{\infty} g(z)\,f_Z(z)\,dz
@@ -107,8 +107,11 @@ $$
 
 ## Related notes
 
+- [[Probability Mass Function (PMF)]] — defines $P(X=x)$ for discrete variables.
+- [[Probability Density Function (PDF)]] — defines $f_X(x)$ for continuous variables.
 - [[Even and odd functions]] — explains why $E Z = 0$ immediately from odd-function symmetry of $z\,e^{-z^2/2}$.
-- [[Jacobian transformation]] — finds the full PDF of $Y = g(Z)$, whereas LOTUS computes $E[g(Z)]$ directly.
+- [[Law of the Unconscious Statistician (LOTUS)]] — full proof, discrete and continuous examples, and common mistakes when computing $E[g(X)]$.
+- [[Jacobian transformation]] — finds the full PDF of $Y = g(Z)$, whereas [[Law of the Unconscious Statistician (LOTUS)|LOTUS]] computes $E[g(Z)]$ directly.
 - [[Independence]] — needed for $E[XY] = E[X]E[Y]$, though not for linearity $E[X+Y] = E[X]+E[Y]$.
 - [[Binomial probability]] — discrete example where $\mathbb{E}[X] = np$.
 - [[Conditional probability]] — conditioning updates probabilities, leading to conditional expectation $E[X \mid A]$.

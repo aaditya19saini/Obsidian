@@ -21,7 +21,7 @@ Here, $X$ counts the number of successes, $n$ is the number of trials, and $p$ i
 
 ## Probability of exactly $k$ successes
 
-The probability of getting exactly $k$ successes in $n$ trials is:
+The probability of getting exactly $k$ successes in $n$ trials (the [[Probability Mass Function (PMF)|PMF]] of $X$) is:
 
 $$
 P(X=k)=\binom{n}{k}p^k(1-p)^{n-k},\qquad k=0,1,\ldots,n

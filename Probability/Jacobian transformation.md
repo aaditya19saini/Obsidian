@@ -1,6 +1,6 @@
 # Jacobian Transformation
 
-A Jacobian transformation (change of variables) tells you how a continuous probability density function (PDF) changes when you transform random variables into new coordinates. Unlike discrete distributions such as [[Binomial probability]]—where probabilities of individual outcomes simply carry over when relabeled—continuous probability measures density per unit length, area, or volume, so stretching or compressing space changes the density.
+A Jacobian transformation (change of variables) tells you how a continuous [[Probability Density Function (PDF)|probability density function (PDF)]] changes when you transform random variables into new coordinates. Unlike discrete distributions such as [[Binomial probability]] (described by a [[Probability Mass Function (PMF)|PMF]])—where probabilities of individual outcomes simply carry over when relabeled—continuous probability measures density per unit length, area, or volume, so stretching or compressing space changes the density.
 
 ## Why the Jacobian is needed
 
@@ -137,8 +137,11 @@ $$
 
 ## Related notes
 
+- [[Probability Density Function (PDF)]] — explains why PDFs measure density per unit length and require Jacobians under transformation.
+- [[Probability Mass Function (PMF)]] — discrete counterpart where point masses carry over without a Jacobian factor.
 - [[Independence]] — joint densities of independent continuous variables factor into products, as used in multivariate Gaussian and Box–Muller transforms.
 - [[Conditional probability]] — conditioning continuous variables uses joint and marginal densities, which transform via Jacobians under reparameterization.
 - [[Taylor series]] — the Jacobian matrix is the multivariate first-order linear term of a smooth map.
-- [[Expected value]] — computes moments like $E(Z^2)$ directly via LOTUS without needing the transformed PDF.
+- [[Expected value]] — defines expectation and variance using moments like $E(Z^2)$.
+- [[Law of the Unconscious Statistician (LOTUS)]] — computes $E[g(X)]$ directly from $f_X(x)$ without needing the Jacobian-transformed PDF.
 - [[Binomial probability]] — discrete comparison where outcome probabilities map directly without a Jacobian volume factor.
