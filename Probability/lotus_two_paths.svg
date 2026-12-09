@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390">
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fe8019"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b8bb26"/>
+    </marker>
+  </defs>
+
+  <rect width="840" height="390" rx="10" fill="#282828"/>
+
+  <!-- Left Panel: Definition Way -->
+  <rect x="20" y="20" width="385" height="310" rx="8" fill="#1d2021" stroke="#3c3836" stroke-width="1.5"/>
+  <text x="212" y="48" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="16" font-weight="bold">By Definition of E[Y] (Two Steps)</text>
+  <text x="212" y="68" text-anchor="middle" fill="#a89984" font-family="sans-serif" font-size="12">Must find the distribution of Y = g(X) first</text>
+
+  <!-- Step 1 -->
+  <rect x="52" y="88" width="320" height="46" rx="6" fill="#282828" stroke="#83a598" stroke-width="1.5"/>
+  <text x="212" y="109" text-anchor="middle" fill="#83a598" font-family="sans-serif" font-size="13" font-weight="bold">1. Start with X's distribution</text>
+  <text x="212" y="126" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="12">PMF P(X = x)  or  PDF f_X(x)</text>
+
+  <!-- Arrow 1 -->
+  <line x1="212" y1="134" x2="212" y2="165" stroke="#fe8019" stroke-width="2" marker-end="url(#arrow-orange)"/>
+  <text x="222" y="154" fill="#fe8019" font-family="sans-serif" font-size="11">Jacobian |dx/dy| or group preimages</text>
+
+  <!-- Step 2 -->
+  <rect x="52" y="168" width="320" height="54" rx="6" fill="#282828" stroke="#fe8019" stroke-width="1.5"/>
+  <text x="212" y="190" text-anchor="middle" fill="#fe8019" font-family="sans-serif" font-size="13" font-weight="bold">2. Derive Y = g(X)'s distribution</text>
+  <text x="212" y="210" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="12">f_Y(y) = sum over x: f_X(x) / |g'(x)|</text>
+
+  <!-- Arrow 2 -->
+  <line x1="212" y1="222" x2="212" y2="253" stroke="#fe8019" stroke-width="2" marker-end="url(#arrow-orange)"/>
+  <text x="222" y="242" fill="#fe8019" font-family="sans-serif" font-size="11">Compute expectation in y-space</text>
+
+  <!-- Step 3 -->
+  <rect x="52" y="256" width="320" height="54" rx="6" fill="#282828" stroke="#d3869b" stroke-width="1.5"/>
+  <text x="212" y="278" text-anchor="middle" fill="#d3869b" font-family="sans-serif" font-size="13" font-weight="bold">3. Integrate / sum over y</text>
+  <text x="212" y="298" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="12">E[Y] = int y * f_Y(y) dy</text>
+
+  <!-- Right Panel: LOTUS -->
+  <rect x="435" y="20" width="385" height="310" rx="8" fill="#1d2021" stroke="#3c3836" stroke-width="1.5"/>
+  <text x="627" y="48" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="16" font-weight="bold">Via LOTUS (Direct Shortcut)</text>
+  <text x="627" y="68" text-anchor="middle" fill="#a89984" font-family="sans-serif" font-size="12">Stay in X-space; never compute f_Y(y)</text>
+
+  <!-- Step 1 -->
+  <rect x="467" y="88" width="320" height="46" rx="6" fill="#282828" stroke="#83a598" stroke-width="1.5"/>
+  <text x="627" y="109" text-anchor="middle" fill="#83a598" font-family="sans-serif" font-size="13" font-weight="bold">1. Start with X's distribution</text>
+  <text x="627" y="126" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="12">PMF P(X = x)  or  PDF f_X(x)</text>
+
+  <!-- Arrow 1 -->
+  <line x1="627" y1="134" x2="627" y2="165" stroke="#b8bb26" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <!-- Bypass Badge -->
+  <rect x="487" y="168" width="280" height="54" rx="6" fill="#282828" stroke="#b8bb26" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="627" y="190" text-anchor="middle" fill="#b8bb26" font-family="sans-serif" font-size="13" font-weight="bold">Skip f_Y(y) and Jacobians!</text>
+  <text x="627" y="210" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="12">Replace x with g(x) inside the weights of X</text>
+
+  <!-- Arrow 2 -->
+  <line x1="627" y1="222" x2="627" y2="253" stroke="#b8bb26" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <!-- Step 2 -->
+  <rect x="467" y="256" width="320" height="54" rx="6" fill="#282828" stroke="#b8bb26" stroke-width="2"/>
+  <text x="627" y="278" text-anchor="middle" fill="#b8bb26" font-family="sans-serif" font-size="13" font-weight="bold">2. Integrate / sum directly over x</text>
+  <text x="627" y="298" text-anchor="middle" fill="#ebdbb2" font-family="sans-serif" font-size="12">E[g(X)] = int g(x) * f_X(x) dx</text>
+
+  <!-- Bottom Banner -->
+  <rect x="20" y="342" width="800" height="34" rx="6" fill="#1d2021" stroke="#fabd2f" stroke-width="1"/>
+  <text x="420" y="364" text-anchor="middle" fill="#fabd2f" font-family="sans-serif" font-size="12.5" font-weight="bold">Why both paths match:  y * f_Y(y) dy  =  g(x) * f_X(x) dx   (probability mass is conserved under mapping)</text>
+</svg>

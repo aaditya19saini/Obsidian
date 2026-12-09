@@ -4,77 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8b2a5f59ab1bd70c",
+        "id": "d536a0b478d42fda",
         "type": "tabs",
         "children": [
           {
-            "id": "1b2e379d1d0e2246",
+            "id": "4a588831c2f67b1d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cpp/Lvalue references and the reference operator.md",
+                "file": "Probability/Binomial probability.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lvalue references and the reference operator"
-            }
-          },
-          {
-            "id": "0a4c8087d3bcd97f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ML/cost function.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "cost function"
-            }
-          },
-          {
-            "id": "9b066990cdcec487",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ML/Stochastic Gradient Descent.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Stochastic Gradient Descent"
-            }
-          },
-          {
-            "id": "ee298584425cef8b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "8-12-26.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "8-12-26"
-            }
-          },
-          {
-            "id": "9c32d4cbddcdce0d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Cpp/Pointers and references.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Pointers and references"
+              "title": "Binomial probability"
             }
           }
         ]
@@ -136,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -242,14 +185,23 @@
   },
   "active": "2b32181915015322",
   "lastOpenFiles": [
-    "ML/cost function.md",
-    "Cpp/Operators.md",
-    "Cpp/Lvalue references and the reference operator.md",
-    "Cpp/Assignment operators.md",
-    "ML/Stochastic Gradient Descent.md",
-    "8-12-26.md",
-    "Excalidraw/Drawing 2026-03-19 11.01.08.excalidraw.md",
+    "Probability/lotus_two_paths.svg",
+    "Probability/29-11-26.md",
+    "Probability/2026-10-12.md",
+    "Machine learning in CPP/simple LR/Simple Linear Regression Math.md",
+    "Projects.md",
+    "Easebuzz/BVP Portfolio AI Playbook Part 1 (1).pdf",
+    "Easebuzz/BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
+    "Easebuzz",
+    "AGENTS.md",
     "Cpp/Pointers and references.md",
+    "Personal/8-12-26.md",
+    "ML/Stochastic Gradient Descent.md",
+    "ML/cost function.md",
+    "Cpp/Lvalue references and the reference operator.md",
+    "Cpp/Operators.md",
+    "Cpp/Assignment operators.md",
+    "Excalidraw/Drawing 2026-03-19 11.01.08.excalidraw.md",
     "Cpp/Input and output.md",
     "Cpp/Initialization.md",
     "ML/Gradient descent.md",
@@ -258,7 +210,6 @@
     "ML/Batch Gradient Descent.md",
     "ML/Advanced Optimizers.md",
     "Probability/Cards.md",
-    "Projects.md",
     "Probability/Untitled.md",
     "FINAL-20261201T085401Z-1-001/FINAL/ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/engineering_metrics_FINAL.xlsx",
@@ -267,9 +218,6 @@
     "FINAL-20261201T085401Z-1-001/FINAL/BAAM_Competitive_Research_.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/PNB proposal_.docx",
     "FINAL-20261201T085401Z-1-001/FINAL/PNB.docx",
-    "FINAL-20261201T085401Z-1-001/FINAL/Affordability Suite Plan.docx",
-    "FINAL-20261201T085401Z-1-001/FINAL/growth_framework.xlsx",
-    "FINAL-20261201T085401Z-1-001/FINAL/affordability_.xlsx",
     "Probability/Taylor series.md",
     "Probability/Jacobian transformation.md",
     "Probability/jacobian_gaussian_scaling.svg",
@@ -278,12 +226,7 @@
     "Probability/Pasted image 20261017173231.png",
     "Probability/Variance and Covariance.md",
     "Probability/covariance_quadrants.svg",
-    "Probability/Independence.md",
-    "Probability/Geometric series.md",
     "Probability/even_odd_functions.svg",
-    "Probability/Even and odd functions.md",
-    "Probability/Conditional probability.md",
-    "Probability/Conditional independence.md",
     "Personal/Pasted image 20261019155928.png",
     "ML/Copilot_20260329_155235 1.png",
     "ML/Pasted image 20260413162835 1.png",
