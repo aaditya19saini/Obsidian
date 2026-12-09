@@ -185,3 +185,4 @@ This is a Maclaurin series, which is a special type of [[Taylor series|Taylor se
 - Infinite sum: $\displaystyle S_\infty=\frac{a}{1-r}$, provided $|r|<1$.
     
 - Geometric series are fundamental to understanding Taylor series, power series, and convergence in calculus.
+- In probability, geometric series govern waiting-time PMFs and explain why the [[St. Petersburg Paradox]] has infinite expectation at $p = \frac{1}{2}$ (sitting right on the $2(1-p) = 1$ divergence boundary).

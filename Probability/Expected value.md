@@ -116,3 +116,4 @@ $$
 - [[Binomial probability]] — discrete example where $\mathbb{E}[X] = np$.
 - [[Conditional probability]] — conditioning updates probabilities, leading to conditional expectation $E[X \mid A]$.
 - [[Taylor series]] — the $e^x$ series shows why Poisson probabilities sum to $1$ and gives $E[X]=\lambda$.
+- [[St. Petersburg Paradox]] — a geometric-waiting-time game with $E[2^N] = \infty$ even though $93.75\%$ of plays pay $\le ₹16$.

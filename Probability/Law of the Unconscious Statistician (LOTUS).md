@@ -201,3 +201,4 @@ Almost every named summary of a distribution is an application of LOTUS:
 - [[Independence]] — when $X$ and $Y$ are independent, 2D LOTUS factors $E[g(X)h(Y)] = E[g(X)]\,E[h(Y)]$.
 - [[Binomial probability]] — discrete PMF where LOTUS computes $E[X^2]$ to get $\operatorname{Var}(X) = np(1-p)$.
 - [[Taylor series]] — expanding $g(x)$ around $\mu$ inside LOTUS gives moment approximations (the delta method) and MGFs.
+- [[St. Petersburg Paradox]] — dramatic example where LOTUS gives $E[2^N] = \infty \neq 2^{E[N]} = 4$, while $E[\ln(2^N)] = \ln 4$.

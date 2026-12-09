@@ -159,3 +159,4 @@ Suppose $p_X(k) = c\,k$ for $k \in \{1, 2, 3, 4\}$ and $0$ otherwise. Find $c$ a
 - [[Law of the Unconscious Statistician (LOTUS)]] — computes $E[g(X)] = \sum g(x)\,p_X(x)$ directly from the PMF.
 - [[Conditional probability]] & [[Independence]] — govern conditional and joint PMFs.
 - [[Variance and Covariance]] — second-moment summaries built from PMFs.
+- [[St. Petersburg Paradox]] — uses the geometric PMF $P(N=n) = 2^{-n}$ to produce an infinite expected payout.
