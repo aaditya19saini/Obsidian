@@ -155,4 +155,4 @@ $$
 - [[Linear Regression]]
 - [[Simple Linear Regression Math]]
 - [[Even and odd functions]]
-- [[Taylor series]] — the delta method $\operatorname{Var}(g(X)) \approx g'(\mu)^2 \operatorname{Var}(X)$ comes from a first-order Taylor approximation.
+- [[Delta method]] — approximates $\operatorname{Var}(g(X)) \approx g'(\mu)^2 \operatorname{Var}(X)$ using a first-order [[Taylor series]].

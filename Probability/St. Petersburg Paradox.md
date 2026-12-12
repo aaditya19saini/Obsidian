@@ -1,83 +1,60 @@
 # St. Petersburg Paradox
 
-The **St. Petersburg Paradox** is a classic problem in probability and decision theory—posed by Nicolas Bernoulli in 1713 and analyzed by Daniel Bernoulli in 1738—showing why **expected monetary value alone** can fail as a guide for rational decisions.
+The **St. Petersburg Paradox** (Nicolas Bernoulli, 1713; Daniel Bernoulli, 1738) is a coin-flipping game whose **[[Expected value|expected payout]] is infinite ($\infty$)**, yet almost nobody would pay even $₹25$ to play once.
 
 ![[st_petersburg_paradox.svg]]
 
 ## 1. The game
 
-A fair coin ($p = \frac{1}{2}$, with [[Independence|independent]] tosses) is tossed repeatedly until the **first Heads** appears:
-- If Heads appears on toss $1$, you win $₹2$.
-- Every extra Tails doubles the payout, and the game ends as soon as Heads lands.
+I toss a fair coin ($p = \frac{1}{2}$, [[Independence|independent]] tosses) until the **first Heads** appears on toss $X$, paying you $g(X) = ₹2^X$:
 
-Let $X$ be the number of tosses until the first Heads ($X \sim \operatorname{Geometric}(0.5)$), with [[Probability Mass Function (PMF)|PMF]] $P(X = n) = \left(\frac{1}{2}\right)^n$ and monetary payoff $g(X) = 2^X$:
+| Outcome | $X$ | Probability $P(X=n)$ | Payout $g(n) = ₹2^n$ |
+| :--- | :---: | :---: | :---: |
+| $\text{H}$ | $1$ | $1/2$ | $₹2$ |
+| $\text{TH}$ | $2$ | $1/4$ | $₹4$ |
+| $\text{TTH}$ | $3$ | $1/8$ | $₹8$ |
+| $\text{TTTH}$ | $4$ | $1/16$ | $₹16$ |
+| First H on toss $n$ | $n$ | $1/2^n$ | $₹2^n$ |
 
-| Outcome | $X$ (tosses) | Probability $P(X=n)$ | Payout $g(n) = ₹2^n$ | Contribution $g(n)P(X=n)$ |
-| :--- | :---: | :---: | :---: | :---: |
-| $\text{H}$ | $1$ | $1/2$ | $₹2$ | $₹1$ |
-| $\text{TH}$ | $2$ | $1/4$ | $₹4$ | $₹1$ |
-| $\text{TTH}$ | $3$ | $1/8$ | $₹8$ | $₹1$ |
-| $\text{TTTH}$ | $4$ | $1/16$ | $₹16$ | $₹1$ |
-| $\text{TTTTH}$ | $5$ | $1/32$ | $₹32$ | $₹1$ |
-| First H on toss $n$ | $n$ | $1/2^n$ | $₹2^n$ | $₹1$ |
-
-**How much would you pay to play this game once?**
+**How much would you pay to enter this game?**
 
 ---
 
-## 2. Expected payoff via LOTUS
+## 2. Expected payout via [[Law of the Unconscious Statistician (LOTUS)|LOTUS]]
 
-Using the **[[Law of the Unconscious Statistician (LOTUS)]]** with $g(X) = 2^X$:
-
-$$
-\mathbb{E}[g(X)] = \sum_{n=1}^{\infty} g(n)\,P(X = n) = \sum_{n=1}^{\infty} 2^n \cdot \frac{1}{2^n} = \sum_{n=1}^{\infty} 1 = 1 + 1 + 1 + \cdots
-$$
-
-Therefore:
+Since $X \sim \operatorname{Geometric}(0.5)$ has [[Probability Mass Function (PMF)|PMF]] $P(X = n) = \frac{1}{2^n}$, LOTUS gives:
 
 $$
-\boxed{\mathbb{E}[2^X] = \infty}
+\mathbb{E}[2^X] = \sum_{n=1}^{\infty} 2^n \cdot \frac{1}{2^n} = \sum_{n=1}^{\infty} 1 = 1 + 1 + 1 + \cdots \implies \boxed{\mathbb{E}[2^X] = \infty}
 $$
 
-Every possible outcome contributes **exactly $₹1$** to the [[Expected value|expected value]], no matter how tiny its probability. If you truncate the game to the first $K$ tosses, the partial expectation is simply $\sum_{n=1}^{K} 2^n \cdot 2^{-n} = K$ rupees.
+Every outcome contributes **$₹1$** to the average. For any finite entry fee $C$, $\mathbb{E}[\text{Net profit}] = \infty - C = \infty$—so pure expected value says you should pay $₹100$, $₹1\text{ lakh}$, or even $₹100\text{ crore}$!
 
----
+### Why nobody actually pays much
 
-## 3. Where is the paradox?
+Look at the real probabilities:
 
-By pure expected-value reasoning, for **any** finite entry fee $C$:
-
-$$
-\mathbb{E}[\text{Net profit}] = \infty - C = \infty
-$$
-
-So mathematically you should pay $₹100$, $₹1\text{ lakh}$, or even $₹100\text{ crore}$ to play once! Yet almost nobody would pay even $₹25$. Look at the actual tail probabilities:
-
-| Minimum payout | Probability $P(g(X) \ge \text{amount})$ |
+| Minimum payout | Probability |
 | :---: | :---: |
 | $₹2$ | $100\%$ |
 | $₹4$ | $50\%$ |
 | $₹8$ | $25\%$ |
 | $₹16$ | $12.5\%$ |
-| $₹32$ | $6.25\%$ |
-| $₹128$ | $1.563\%$ |
 | $₹1{,}024$ | $0.195\%$ |
 
-There is a **$93.75\%$ chance** you win **$₹16$ or less**. The infinite mean is driven entirely by astronomically rare tail outcomes (e.g., $30$ Tails in a row happens with probability $2^{-31} \approx 1$ in $2.15\text{ billion}$, pays $\approx ₹215\text{ crore}$, and contributes $₹1$ to the sum).
+There is a **$93.75\%$ chance you win $₹16$ or less**. The infinite mean is dominated by astronomically rare tails.
 
 ---
 
-## 4. How the paradox is resolved
+## 3. Daniel Bernoulli's solution: Expected utility
 
-### A. Diminishing marginal utility (Daniel Bernoulli, 1738)
-
-People maximize expected **utility** rather than raw rupees. Receiving $₹10{,}000$ when you have $₹1{,}000$ transforms your life far more than receiving $₹10{,}000$ when you already have $₹10\text{ crore}$. Bernoulli modeled this with logarithmic utility $U(w) = \ln(w)$, which is strictly increasing and concave (risk-averse):
+People value money nonlinearly: gaining $₹10{,}000$ when you have $₹1{,}000$ matters far more than when you have $₹10\text{ crore}$. Bernoulli modeled this with concave **logarithmic utility** $U(w) = \ln(w)$:
 
 $$
 U'(w) = \frac{1}{w} > 0, \qquad U''(w) = -\frac{1}{w^2} < 0
 $$
 
-Under $\ln(\cdot)$, exponential payouts $2^x$ become **linear** ($x \ln 2$), allowing the decaying probabilities $2^{-x}$ to dominate:
+Under $\ln(\cdot)$, exponential payouts $2^x$ grow only linearly ($x\ln 2$), so decaying probabilities $2^{-x}$ win:
 
 ```desmos-graph
 left=0; right=8;
@@ -88,90 +65,47 @@ y=\ln(2^x)|GREEN|
 y=2^{-x}|BLUE|
 ```
 
-Applying [[Law of the Unconscious Statistician (LOTUS)|LOTUS]] to utility of payout directly:
+Applying LOTUS directly to utility of payout gives a **finite** expected utility:
 
 $$
-\mathbb{E}[U(g(X))] = \sum_{n=1}^{\infty} \frac{\ln(2^n)}{2^n} = (\ln 2)\sum_{n=1}^{\infty} \frac{n}{2^n}
+\mathbb{E}[\ln(2^X)] = (\ln 2)\sum_{n=1}^{\infty} \frac{n}{2^n} = 2\ln 2 = \ln 4 \implies \boxed{\text{CE} = ₹4}
 $$
 
-Using the derivative identity $\sum_{n=1}^{\infty} n r^n = \frac{r}{(1-r)^2}$ (for $|r| < 1$, derived from a [[Geometric series]]) at $r = \frac{1}{2}$ gives $\sum_{n=1}^{\infty} \frac{n}{2^n} = \frac{1/2}{(1/2)^2} = 2$, so:
+With existing wealth $W$, the fair ticket price $C$ solves $\mathbb{E}[\ln(W - C + 2^X)] = \ln W$, so $C$ depends on your wealth (not a fixed $₹4$).
 
-$$
-\boxed{\mathbb{E}[\ln(2^X)] = 2\ln 2 = \ln 4}
-$$
+> [!proof]- Derivation of $\sum_{n=1}^{\infty}\frac{n}{2^n} = 2$ & Menger's caveat
+> **Key strategic move:** Multiply $S = \sum_{n=1}^\infty \frac{n}{2^n}$ by $\frac{1}{2}$ and subtract (just like a [[Geometric series]]):
+> $$
+> \frac{1}{2}S = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots = 1 \implies S = 2
+> $$
+> **Caveat (Menger, 1934):** Because $\ln w$ is unbounded, a game paying $e^{2^n}$ still gives $\mathbb{E}[\ln(e^{2^X})] = \infty$. Bounded utility or a finite bankroll avoids this completely.
 
-The certainty equivalent in this simplified model is $\ln(\text{CE}) = \ln 4 \implies \boxed{\text{CE} = ₹4}$.
-
-In the full model with starting wealth $W$, the maximum acceptable entry fee $C$ solves:
-
-$$
-\mathbb{E}\bigl[\ln(W - C + 2^X)\bigr] = \ln W
-$$
-
-So the fair price depends on your wealth (about $₹4.37$ if $W = ₹100$, and around $₹10.94$ even if $W = ₹10\text{ lakh}$)—$₹4$ is not a universal constant.
-
-> **Caveat (Menger's Super-St. Petersburg Paradox, 1934):** If utility $U(w)$ is *unbounded* (like $\ln w$), a casino could offer $e^{2^n}$ instead of $2^n$, making $\mathbb{E}[\ln(e^{2^X})] = \infty$ again. Utility alone resolves *every* variant only if utility is bounded.
-
-### B. Finite casino bankroll
-
-No real-world house has infinite money. If payouts are capped at $₹2^K$, the tail sums via a [[Geometric series]]:
-
-$$
-\mathbb{E}[\text{payout}] = \sum_{n=1}^{K} 2^n \cdot \frac{1}{2^n} + \sum_{n=K+1}^{\infty} 2^K \cdot \frac{1}{2^n} = K + 2^K \cdot \frac{1}{2^K} = K + 1
-$$
-
-- Cap $= ₹1{,}024$ ($K = 10$): $\mathbb{E}[\text{payout}] = \mathbf{₹11}$
-- Cap $= ₹10{,}48{,}576$ ($K = 20$): $\mathbb{E}[\text{payout}] = \mathbf{₹21}$
-- Cap $\approx ₹107\text{ crore}$ ($K = 30$): $\mathbb{E}[\text{payout}] = \mathbf{₹31}$
+> [!example]- Real-world caps & biased-coin boundary
+> - **Finite casino bankroll ($₹2^K$ cap):** $\mathbb{E}[\text{payout}] = \sum_{n=1}^K 1 + 2^K \sum_{n=K+1}^\infty 2^{-n} = K + 1$. Even a $₹10{,}48{,}576$ cap ($K=20$) gives only **$₹21$**.
+> - **Biased coin ($P(\text{Heads}) = p$):** $\mathbb{E}[2^X] = 2p\sum_{n=0}^{\infty}\bigl(2(1-p)\bigr)^n$ converges via [[Geometric series]] if and only if $p > \frac{1}{2}$.
 
 ---
 
-## 5. Does this contradict the Law of Large Numbers?
+## 4. Does this contradict the Law of Large Numbers?
 
-No. The Strong Law of Large Numbers ($\bar{Y}_m \xrightarrow{\text{a.s.}} \mathbb{E}[Y]$) requires **integrability**:
-
-$$
-\mathbb{E}[|Y|] < \infty
-$$
-
-Because $\mathbb{E}[2^X] = \infty$ (and $\operatorname{Var}(2^X) = \infty$; see [[Variance and Covariance]]), $Y = 2^X$ violates that hypothesis. In repeated independent plays, the sample mean $\bar{Y}_m \to \infty$ almost surely, but Feller showed it grows only logarithmically in the number of games $m$:
-
-$$
-\frac{\bar{Y}_m}{\log_2 m} \xrightarrow{P} 1
-$$
-
-Even after $m = 1{,}024$ games, the typical average winning per game is only around $\log_2(1024) = ₹10$.
+No. The Strong Law of Large Numbers ($\bar{Y}_m \xrightarrow{\text{a.s.}} \mathbb{E}[Y]$) requires **integrability**: $\mathbb{E}[|Y|] < \infty$. Because $\mathbb{E}[2^X] = \infty$, the sample mean does not settle to a finite number—it slowly drifts to $\infty$ (roughly $\log_2 m$ after $m$ games).
 
 ---
 
-## 6. Biased coin: when does $\mathbb{E}[2^X]$ become finite?
+## 5. Common mistakes & core takeaway
 
-If the coin has $P(\text{Heads}) = p \in (0, 1)$, then $P(X = n) = (1 - p)^{n-1}p$ and:
-
-$$
-\mathbb{E}[2^X] = \sum_{n=1}^{\infty} 2^n (1 - p)^{n-1}p = 2p \sum_{n=0}^{\infty} \bigl(2(1 - p)\bigr)^n
-$$
-
-By the [[Geometric series]] convergence condition $|r| < 1$, this is finite **if and only if** $2(1 - p) < 1 \iff p > \frac{1}{2}$ (e.g., $p = 0.6 \implies \mathbb{E}[2^X] = \frac{1.2}{1 - 0.8} = ₹6$). The fair coin ($p = \frac{1}{2}$) sits directly on the divergence boundary.
-
----
-
-## 7. Common mistakes & core takeaway
-
-- **Confusing $\mathbb{E}[2^X]$ with $2^{\mathbb{E}[X]}$:** Since $X \sim \operatorname{Geometric}(0.5)$ has $\mathbb{E}[X] = 2$, it is wrong to guess $\mathbb{E}[2^X] = 2^2 = ₹4$. Because $g$ is nonlinear, $\mathbb{E}[g(X)] = \infty \neq g(\mathbb{E}[X]) = 4$.
-- **Confusing $\mathbb{E}[U(X)]$ with $U(\mathbb{E}[X])$:** By concavity (Jensen's inequality), risk aversion makes:
+- **Confusing $\mathbb{E}[2^X]$ with $2^{\mathbb{E}[X]}$:** Here $\mathbb{E}[X] = 2$, yet $\mathbb{E}[2^X] = \infty \neq 4$.
+- **Maximizing expected rupees instead of utility:** Because $U$ is concave,
   $$
   \boxed{\mathbb{E}[U(X)] \neq U(\mathbb{E}[X])}
   $$
-  The entire probability distribution matters—not just its first moment.
-
----
+  The entire distribution matters, not just its first moment.
 
 ## Related notes
 
-- [[Expected value]] — definition of $\mathbb{E}[X]$, infinite expectations, and integrability.
-- [[Probability Mass Function (PMF)]] — geometric PMF $P(X = n) = (1-p)^{n-1}p$.
+- [[Expected value]] — defines expectation and why integrability ($\mathbb{E}[|X|] < \infty$) matters.
 - [[Law of the Unconscious Statistician (LOTUS)]] — computes $\mathbb{E}[2^X]$ and $\mathbb{E}[\ln(2^X)]$ directly from $X$'s PMF.
-- [[Geometric series]] — determines convergence ($2(1-p) < 1$), gives $\sum n r^n = \frac{r}{(1-r)^2}$, and yields the capped expectation $K + 1$.
-- [[Independence]] — coin tosses are independent across trials.
-- [[Variance and Covariance]] — heavy-tailed payoffs where variance also diverges.
+- [[Probability Mass Function (PMF)]] — geometric PMF $P(X = n) = 2^{-n}$ governing the first Heads.
+- [[Geometric series]] — derives $\sum n/2^n = 2$, the $K+1$ cap formula, and the $p > \frac{1}{2}$ boundary.
+- [[Independence]] — coin tosses are independent across flips.
+- [[Variance and Covariance]] — another example of a heavy-tailed game whose variance diverges.

@@ -109,6 +109,7 @@ $$
 
 - [[Probability Mass Function (PMF)]] — defines $P(X=x)$ for discrete variables.
 - [[Probability Density Function (PDF)]] — defines $f_X(x)$ for continuous variables.
+- [[General normal distribution PDF]] — derives the Gaussian density used in the standard-normal examples above.
 - [[Even and odd functions]] — explains why $E Z = 0$ immediately from odd-function symmetry of $z\,e^{-z^2/2}$.
 - [[Law of the Unconscious Statistician (LOTUS)]] — full proof, discrete and continuous examples, and common mistakes when computing $E[g(X)]$.
 - [[Jacobian transformation]] — finds the full PDF of $Y = g(Z)$, whereas [[Law of the Unconscious Statistician (LOTUS)|LOTUS]] computes $E[g(Z)]$ directly.
