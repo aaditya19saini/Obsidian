@@ -4,21 +4,23 @@
     "type": "split",
     "children": [
       {
-        "id": "d536a0b478d42fda",
+        "id": "0588708d7ec812df",
         "type": "tabs",
         "children": [
           {
-            "id": "4a588831c2f67b1d",
+            "id": "4328a1873f4d031c",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal/8-12-26.md",
+                "file": "Tracker.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "8-12-26"
+              "title": "Tracker"
             }
           }
         ]
@@ -55,7 +57,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "inversio",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -167,7 +169,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,12 +186,15 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "4a588831c2f67b1d",
+  "active": "4328a1873f4d031c",
   "lastOpenFiles": [
+    "Tracker.md",
+    "Personal/Inversion.md",
+    "Projects/dcf_background_knowledge.md",
+    "Personal/8-12-26.md",
     "Personal/2026-11-29.md",
     "Personal/Pasted image 20261019155928.png",
     "Personal/Intuition.md",
-    "Probability/Inversion.md",
     "Probability/General normal distribution PDF.md",
     "Probability/Assertions.md",
     "Probability/Probability Density Function (PDF).md",
@@ -216,8 +222,6 @@
     "Easebuzz",
     "AGENTS.md",
     "Cpp/Pointers and references.md",
-    "Personal/8-12-26.md",
-    "ML/Stochastic Gradient Descent.md",
     "Cpp/lvalue_reference_memory.svg",
     "FINAL-20261201T085401Z-1-001/FINAL/ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/engineering_metrics_FINAL.xlsx",
