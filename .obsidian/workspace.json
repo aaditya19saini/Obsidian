@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probability/Assertions.md",
+                "file": "Probability/Binomial probability.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Assertions"
+              "title": "Binomial probability"
             }
           }
         ],
@@ -184,8 +184,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,6 +202,7 @@
   },
   "active": "5c7c0e0e170376e5",
   "lastOpenFiles": [
+    "Cpp/Assertions.md",
     "Tracker.md",
     "Personal/Inversion.md",
     "Projects/dcf_background_knowledge.md",
@@ -211,7 +211,6 @@
     "Personal/Pasted image 20261019155928.png",
     "Personal/Intuition.md",
     "Probability/General normal distribution PDF.md",
-    "Probability/Assertions.md",
     "Probability/Probability Density Function (PDF).md",
     "Probability/Independence and conditional independence.md",
     "Probability/Independence.md",
@@ -236,7 +235,6 @@
     "Easebuzz/BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
     "Easebuzz",
     "AGENTS.md",
-    "Cpp/Pointers and references.md",
     "Cpp/lvalue_reference_memory.svg",
     "FINAL-20261201T085401Z-1-001/FINAL/ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/engineering_metrics_FINAL.xlsx",
