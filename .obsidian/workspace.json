@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probability/Box-Muller transform.md",
+                "file": "Probability/Rayleigh distribution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Box-Muller transform"
+              "title": "Rayleigh distribution"
             }
           }
         ]
@@ -185,6 +185,8 @@
   },
   "active": "5c7c0e0e170376e5",
   "lastOpenFiles": [
+    "Probability/Box-Muller transform.md",
+    "Probability/Rayleigh distribution.md",
     "Probability/Binomial probability.md",
     "Cpp/Assertions.md",
     "Tracker.md",
@@ -202,7 +204,6 @@
     "Probability/Variance and Covariance.md",
     "Probability/Taylor series convergence and remainder.md",
     "Probability/St. Petersburg Paradox.md",
-    "Probability/Box-Muller transform.md",
     "Probability/Delta method.md",
     "Probability/St.Petersburg Paradox.md",
     "Probability/Law of the Unconscious Statistician (LOTUS).md",
@@ -217,7 +218,6 @@
     "Easebuzz/BVP Portfolio AI Playbook Part 1 (1).pdf",
     "Easebuzz/BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
     "Easebuzz",
-    "AGENTS.md",
     "Cpp/lvalue_reference_memory.svg",
     "FINAL-20261201T085401Z-1-001/FINAL/ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/engineering_metrics_FINAL.xlsx",

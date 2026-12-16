@@ -61,3 +61,4 @@ $$
 - [[General normal distribution PDF]] — gives the one-dimensional Gaussian density that Box–Muller generates.
 - [[Independence]] — explains why $(X, Y)$'s density factors and why $(R, \Theta)$ are independent.
 - [[Probability Density Function (PDF)]] — joint and radial densities integrated over $(r, \theta)$.
+- [[Rayleigh distribution]] — identifies the polar radius of two standard normal variables as Rayleigh distributed.

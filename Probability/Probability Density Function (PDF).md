@@ -94,4 +94,5 @@ Then $P(X > 1) = \int_1^{\infty} 2e^{-2x}\,dx = \left[-e^{-2x}\right]_1^{\infty}
 - [[Jacobian transformation]] — finds the new PDF $f_Y(y)$ when $Y = g(X)$ stretches or compresses space.
 - [[Even and odd functions]] — parity shortcuts for symmetric PDFs like $\mathcal{N}(0, 1)$.
 - [[General normal distribution PDF]] — derives the normalizing constant and the general $\mathcal{N}(\mu,\sigma^2)$ density.
+- [[Rayleigh distribution]] — shows how a radial density arises from a two-dimensional Gaussian and circular-ring area.
 - [[Independence]] & [[Conditional probability]] — govern joint factorization and conditional PDFs.
