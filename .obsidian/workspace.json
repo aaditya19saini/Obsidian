@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probability/Rayleigh distribution.md",
+                "file": "Probability/Box-Muller transform.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rayleigh distribution"
+              "title": "Box-Muller transform"
             }
           }
         ]
@@ -183,13 +183,14 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "5c7c0e0e170376e5",
+  "active": "2b32181915015322",
   "lastOpenFiles": [
+    "Personal/Session memory.md",
+    "Tracker.md",
     "Probability/Box-Muller transform.md",
     "Probability/Rayleigh distribution.md",
     "Probability/Binomial probability.md",
     "Cpp/Assertions.md",
-    "Tracker.md",
     "Personal/Inversion.md",
     "Projects/dcf_background_knowledge.md",
     "Personal/8-12-26.md",
@@ -214,7 +215,6 @@
     "Probability/29-11-26.md",
     "Probability/2026-10-12.md",
     "Machine learning in CPP/simple LR/Simple Linear Regression Math.md",
-    "Projects.md",
     "Easebuzz/BVP Portfolio AI Playbook Part 1 (1).pdf",
     "Easebuzz/BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
     "Easebuzz",
