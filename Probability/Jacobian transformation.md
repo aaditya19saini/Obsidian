@@ -85,4 +85,6 @@ The $\frac{1}{\sigma}$ in front of the Normal PDF is literally the Jacobian of s
 - [[Probability Mass Function (PMF)]] — discrete counterpart where point masses carry over without a Jacobian factor.
 - [[Law of the Unconscious Statistician (LOTUS)]] — computes $E[g(X)]$ directly from $f_X(x)$ without finding the transformed PDF.
 - [[Taylor series]] — the Jacobian matrix is the multivariate first-order linear approximation of a smooth map.
+- [[u-substitution]] — the 1D rule $f_Y(y) = f_X(x)\left|\frac{dx}{dy}\right|$ is a substitution applied to a density.
+- [[Change of variables in multiple integrals]] — the pure-calculus version: $|\det J|$ as an area-scaling factor in double integrals.
 - [[Independence]] — joint densities of independent continuous variables factor into products.

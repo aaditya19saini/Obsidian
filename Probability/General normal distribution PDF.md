@@ -44,47 +44,9 @@ $$
 I = \int_{-\infty}^{\infty} e^{-z^2/2}\,dz.
 $$
 
-## Deriving the Gaussian integral
+## Evaluating the Gaussian integral
 
-The integral is difficult in one dimension, but its square becomes a two-dimensional area integral:
-
-$$
-I^2
-= \left(\int_{-\infty}^{\infty} e^{-x^2/2}\,dx\right)
-  \left(\int_{-\infty}^{\infty} e^{-y^2/2}\,dy\right)
-$$
-
-$$
-= \iint_{\mathbb{R}^2} e^{-(x^2+y^2)/2}\,dx\,dy.
-$$
-
-Use polar coordinates:
-
-$$
-x=r\cos\theta, \qquad y=r\sin\theta,
-$$
-
-$$
-x^2+y^2=r^2, \qquad dx\,dy=r\,dr\,d\theta.
-$$
-
-The Jacobian factor $r$ is the area-scaling term from [[Jacobian transformation]]. Thus,
-
-$$
-I^2
-= \int_0^{2\pi}\int_0^\infty e^{-r^2/2}r\,dr\,d\theta.
-$$
-
-Use $u=r^2/2$, so $du=r\,dr$:
-
-$$
-I^2
-= \int_0^{2\pi}d\theta\int_0^\infty e^{-u}\,du
-= 2\pi\cdot 1
-= 2\pi.
-$$
-
-Since $I>0$,
+$e^{-z^2/2}$ has no elementary antiderivative. The trick is to square $I$, switch to polar coordinates (where the Jacobian factor $r$ appears), and finish with $u = r^2/2$. The full derivation lives in [[Gaussian integral]]; the result is
 
 $$
 I=\sqrt{2\pi}.
@@ -182,6 +144,8 @@ The $1/\sigma$ in front and the horizontal substitution by $\sigma$ cancel exact
 - [[Probability Density Function (PDF)]] — explains why the normal curve's area, rather than its point height, gives probability.
 - [[Expected value]] — uses the standard normal PDF to compute means and moments.
 - [[Variance and Covariance]] — explains why the spread parameter is the variance $\sigma^2$.
-- [[Jacobian transformation]] — supplies the $r$ factor in the Gaussian integral and the $1/\sigma$ factor under rescaling.
+- [[Gaussian integral]] — derives $\int e^{-z^2/2}\,dz = \sqrt{2\pi}$, the source of the normalizing constant.
+- [[u-substitution]] — the $z = (x-\mu)/\sigma$ substitution behind the normalization check.
+- [[Jacobian transformation]] — supplies the $1/\sigma$ factor under rescaling.
 - [[Box-Muller transform]] — uses the two-dimensional Gaussian density derived from the standard normal PDF.
 - [[Even and odd functions]] — gives symmetry shortcuts for centered normal distributions.

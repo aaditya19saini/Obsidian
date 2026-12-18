@@ -49,7 +49,7 @@ At a single point $c$, the interval has zero width: $P(X = c) = \int_c^c f_X(x)\
 
 ## 3. Links to CDF, expectation, and transformations
 
-- **CDF & derivative:** $F_X(x) = \int_{-\infty}^x f_X(t)\,dt$, and $f_X(x) = F_X'(x)$ where differentiable.
+- **CDF & derivative:** $F_X(x) = \int_{-\infty}^x f_X(t)\,dt$, and $f_X(x) = F_X'(x)$ where differentiable (the [[Fundamental theorem of calculus]]).
 - **[[Expected value]] & [[Law of the Unconscious Statistician (LOTUS)|LOTUS]]:**
   $$
   E[X] = \int_{-\infty}^{\infty} x\,f_X(x)\,dx, \qquad E[g(X)] = \int_{-\infty}^{\infty} g(x)\,f_X(x)\,dx
@@ -93,6 +93,7 @@ Then $P(X > 1) = \int_1^{\infty} 2e^{-2x}\,dx = \left[-e^{-2x}\right]_1^{\infty}
 - [[Law of the Unconscious Statistician (LOTUS)]] — computes $E[g(X)]$ directly from $f_X(x)$ without transforming the PDF.
 - [[Jacobian transformation]] — finds the new PDF $f_Y(y)$ when $Y = g(X)$ stretches or compresses space.
 - [[Even and odd functions]] — parity shortcuts for symmetric PDFs like $\mathcal{N}(0, 1)$.
+- [[Fundamental theorem of calculus]] — why the PDF is the derivative of the CDF and why $P(a \le X \le b) = F_X(b) - F_X(a)$.
 - [[General normal distribution PDF]] — derives the normalizing constant and the general $\mathcal{N}(\mu,\sigma^2)$ density.
 - [[Rayleigh distribution]] — shows how a radial density arises from a two-dimensional Gaussian and circular-ring area.
 - [[Independence]] & [[Conditional probability]] — govern joint factorization and conditional PDFs.

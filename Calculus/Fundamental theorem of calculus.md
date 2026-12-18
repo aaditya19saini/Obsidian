@@ -1,3 +1,7 @@
+---
+tags: [differential, integral]
+---
+
 # Fundamental Theorem of Calculus
 
 The **Fundamental Theorem of Calculus (FTC)** says differentiation and integration undo each other.

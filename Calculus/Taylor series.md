@@ -1,3 +1,7 @@
+---
+tags: [differential]
+---
+
 # Taylor Series
 
 A **Taylor series** rewrites a smooth function like $e^x$, $\sin x$, or $\ln(1+x)$ as an infinite polynomial built from information at a single anchor point $a$.
@@ -117,4 +121,5 @@ Differentiating term-by-term immediately gives $\cos x = 1 - \frac{x^2}{2!} + \f
 - [[Even and odd functions]] — parity determines whether a Maclaurin series contains only even or only odd powers.
 - [[Delta method]] — uses a first-order Taylor expansion around $\mu$ to approximate $\operatorname{Var}(g(X))$.
 - [[Jacobian transformation]] — multivariate first-order Taylor term (linearization) of a smooth coordinate change.
+- [[Change of variables in multiple integrals]] — that same linearization is why $|\det J|$ measures local area scaling.
 - [[Expected value]] — uses the $e^x$ series to compute Poisson means and moment generating functions.

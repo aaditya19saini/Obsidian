@@ -58,6 +58,8 @@ $$
 ## Related notes
 
 - [[Jacobian transformation]] — supplies the polar area-scaling factor $|\det J| = r$.
+- [[Change of variables in multiple integrals]] — the calculus behind $dx\,dy = r\,dr\,d\theta$.
+- [[Gaussian integral]] — the same square-and-go-polar trick, used to normalize the Gaussian rather than sample it.
 - [[General normal distribution PDF]] — gives the one-dimensional Gaussian density that Box–Muller generates.
 - [[Independence]] — explains why $(X, Y)$'s density factors and why $(R, \Theta)$ are independent.
 - [[Probability Density Function (PDF)]] — joint and radial densities integrated over $(r, \theta)$.

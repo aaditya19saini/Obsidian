@@ -73,7 +73,7 @@ $$
 F_R(r)=\int_0^r\frac{t}{\sigma^2}e^{-t^2/(2\sigma^2)}\,dt.
 $$
 
-Use the substitution $u=t^2/(2\sigma^2)$, so $du=(t/\sigma^2)\,dt$:
+Use the substitution $u=t^2/(2\sigma^2)$, so $du=(t/\sigma^2)\,dt$ (see [[u-substitution]]):
 
 $$
 F_R(r)=\int_0^{r^2/(2\sigma^2)}e^{-u}\,du
@@ -145,4 +145,6 @@ In particular, for standard normal $Z_1,Z_2$, $Z_1^2+Z_2^2\sim\chi^2_2$, $\sqrt{
 - [[Probability Density Function (PDF)]] — explains how a density differs from point probability and how integration gives interval probabilities.
 - [[Box-Muller transform]] — uses the radius of two standard Gaussian coordinates, which follows the standard Rayleigh distribution.
 - [[Jacobian transformation]] — the polar-coordinate area factor is the analytic counterpart of the circular-ring factor used in the derivation.
+- [[Change of variables in multiple integrals]] — $dA = r\,dr\,d\theta$ is exactly the ring area $2\pi r\,dr$ once $\theta$ is integrated out.
+- [[u-substitution]] — the CDF integral collapses via $u = t^2/(2\sigma^2)$.
 - [[General normal distribution PDF]] — gives the Gaussian coordinate density from which the Rayleigh radial density is derived.

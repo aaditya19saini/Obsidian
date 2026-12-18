@@ -1,3 +1,7 @@
+---
+tags: [differential, integral]
+---
+
 # Even and Odd Functions
 
 Even and odd functions describe two kinds of symmetry in a function's graph and formula. In calculus and probability, spotting symmetry lets you simplify integrals, compute expectations by inspection, and predict which terms appear in a [[Taylor series]].
@@ -71,6 +75,22 @@ $$
 \end{cases}
 $$
 
+> [!proof]- Proof: flip the left half with $u = -x$
+> Split at $0$ and substitute $x = -u$, $dx = -du$ in the left piece ([[u-substitution]]):
+>
+> $$
+> \int_{-a}^{0} f(x)\,dx = \int_{a}^{0} f(-u)\,(-du) = \int_{0}^{a} f(-u)\,du
+> $$
+>
+> So the full integral is
+>
+> $$
+> \int_{-a}^{a} f(x)\,dx = \int_{0}^{a} \big[f(-u) + f(u)\big]\,du
+> $$
+>
+> - Even: $f(-u) + f(u) = 2f(u)$, giving $2\int_0^a f$.
+> - Odd: $f(-u) + f(u) = 0$, giving $0$.
+
 **Why this matters in probability:**
 - For $Z \sim \mathcal{N}(0,1)$, the PDF $f_Z(z) = \frac{1}{\sqrt{2\pi}}e^{-z^2/2}$ is **even**, while $z$ is **odd**. Their product $z\,f_Z(z)$ is **odd** (and integrable), so the [[Expected value|expected value]] is:
   $$
@@ -88,4 +108,6 @@ $$
 ## Related notes
 
 - [[Taylor series]] — Maclaurin series of even/odd functions contain only even/odd powers of $x$.
+- [[u-substitution]] — the substitution $u = -x$ is what proves the symmetric-integral shortcut.
+- [[Gaussian integral]] — evenness of $e^{-x^2}$ halves $\sqrt{\pi}$ to get the half-line value.
 - [[Jacobian transformation]] — non-monotonic even transformations like $Y = Z^2$ map $\pm\sqrt{y}$ to the same $y$, and Gaussian symmetry simplifies expectations.

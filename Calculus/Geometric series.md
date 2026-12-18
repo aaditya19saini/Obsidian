@@ -1,3 +1,7 @@
+---
+tags: [differential]
+---
+
 # Geometric Series
 
 A **geometric series** adds up terms where each one is the previous term times a fixed **common ratio** $r$.

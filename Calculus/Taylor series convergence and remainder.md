@@ -1,3 +1,7 @@
+---
+tags: [differential]
+---
+
 # Taylor Series Convergence and Remainder
 
 A **Taylor polynomial** $P_n(x)$ always exists when $f$ has $n$ derivatives at $a$, but the infinite **[[Taylor series]]** does not always converge to $f(x)$ everywhere. Two tools tell you *where* it works and *how accurate* a finite truncation is: the **radius of convergence** and the **Lagrange remainder**.
@@ -74,3 +78,4 @@ Using $P_3(x) = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!}$ at $x = 0.1$ around $a 
 
 - [[Taylor series]] — derives the Taylor polynomial $P_n(x)$ and Maclaurin expansions.
 - [[Geometric series]] — $\frac{1}{1-x} = \sum x^n$ diverges for $|x| \ge 1$ for the exact same radius-of-convergence reason.
+- [[Fundamental theorem of calculus]] — repeatedly applying $f(x) = f(a) + \int_a^x f'(t)\,dt$ is how Taylor's theorem and its remainder are derived.
