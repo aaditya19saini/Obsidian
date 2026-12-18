@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probability/Box-Muller transform.md",
+                "file": "Calculus/Even and odd functions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Box-Muller transform"
+              "title": "Even and odd functions"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -186,9 +185,19 @@
   },
   "active": "5c7c0e0e170376e5",
   "lastOpenFiles": [
+    "Probability/Box-Muller transform.md",
+    "Calculus/Fundamental theorem of calculus.md.tmp.995741.6aff1b957d1a",
+    "Calculus/Fundamental theorem of calculus.md",
+    "Calculus/Fundamental theorem of calculus.md.tmp.995741.71fe58b201ea",
+    "Calculus/Geometric series.md.tmp.995741.36e5d80b715b",
+    "Calculus/even_odd_functions.svg",
+    "Calculus/Even and odd functions.md",
+    "Calculus/Geometric series.md",
+    "Calculus/Taylor series convergence and remainder.md",
+    "Calculus/Taylor series.md",
+    "Calculus",
     "Personal/Session memory.md",
     "Tracker.md",
-    "Probability/Box-Muller transform.md",
     "Probability/Rayleigh distribution.md",
     "Probability/Binomial probability.md",
     "Cpp/Assertions.md",
@@ -207,15 +216,9 @@
     "Probability/Taylor series convergence and remainder.md",
     "Probability/St. Petersburg Paradox.md",
     "Probability/Delta method.md",
-    "Probability/St.Petersburg Paradox.md",
-    "Probability/Law of the Unconscious Statistician (LOTUS).md",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
-    "Probability/Probability Mass Function (PMF).md",
     "Probability/lotus_two_paths.svg",
-    "Probability/29-11-26.md",
-    "Probability/2026-10-12.md",
-    "Machine learning in CPP/simple LR/Simple Linear Regression Math.md",
     "Easebuzz/BVP Portfolio AI Playbook Part 1 (1).pdf",
     "Easebuzz/BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
     "Easebuzz",
@@ -223,15 +226,10 @@
     "FINAL-20261201T085401Z-1-001/FINAL/ATMMAY20264894DAAE2393407E9B7CA49E48E36E5E.XLSX.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/engineering_metrics_FINAL.xlsx",
     "FINAL-20261201T085401Z-1-001/FINAL/BBPS merchants.xlsx",
-    "FINAL-20261201T085401Z-1-001/FINAL/affordability_suite_call.docx",
-    "FINAL-20261201T085401Z-1-001/FINAL/BAAM_Competitive_Research_.xlsx",
-    "FINAL-20261201T085401Z-1-001/FINAL/PNB proposal_.docx",
-    "FINAL-20261201T085401Z-1-001/FINAL/PNB.docx",
     "Probability/jacobian_gaussian_scaling.svg",
     "Probability/Pasted image 20261015225156.png",
     "Probability/Pasted image 20261017173231.png",
     "Probability/covariance_quadrants.svg",
-    "Probability/even_odd_functions.svg",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]

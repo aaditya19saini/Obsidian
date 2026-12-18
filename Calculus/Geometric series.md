@@ -1,188 +1,162 @@
 # Geometric Series
 
-## 1. Definition
+A **geometric series** adds up terms where each one is the previous term times a fixed **common ratio** $r$.
 
-A geometric series is the sum of the terms of a geometric sequence, where each term is obtained by multiplying the previous term by a constant called the common ratio $r$.
+It is the one infinite series you can sum in closed form by hand, which is why it shows up everywhere: loan payments, waiting-time probabilities, and the simplest [[Taylor series]].
 
-For example:
+## 1. Toy example: halving your pocket money
 
-$$
- 2+6+18+54+162+\cdots 
-$$
+You get ₹100 today, ₹50 tomorrow, ₹25 the day after, and so on, halving forever.
 
-Here, each term is multiplied by $3$, so the common ratio is $r=3$.
+| Day | Payment | Running total |
+| :---: | :---: | :---: |
+| 1 | ₹100 | ₹100 |
+| 2 | ₹50 | ₹150 |
+| 3 | ₹25 | ₹175 |
+| 4 | ₹12.50 | ₹187.50 |
+| 5 | ₹6.25 | ₹193.75 |
 
-The general form of a geometric series is:
+Each day closes **half the remaining gap** to ₹200, so the total never passes ₹200 but gets arbitrarily close.
 
-$$
- a+ar+ar^2+ar^3+\cdots 
-$$
+**Infinitely many payments, finite total: ₹200.**
 
-where:
+---
 
-- $a$ = first term
-    
-- $r$ = common ratio
-    
-- $n$ = number of terms
-    
-
-## 2. Sum of a Finite Geometric Series
-
-The sum of the first $n$ terms is:
+## 2. General form
 
 $$
- \boxed{S_n=\frac{a(1-r^n)}{1-r}}, \qquad r\neq 1 
+a + ar + ar^2 + ar^3 + \cdots
 $$
 
-An equivalent form is:
+| Symbol | Meaning |
+| :--- | :--- |
+| $a$ | first term (₹100 above) |
+| $r$ | common ratio: each term $\div$ the previous one ($\frac12$ above) |
+| $n$ | number of terms, for a finite sum |
+
+---
+
+## 3. Finite sum
+
+The sum of the first $n$ terms is
 
 $$
- S_n=\frac{a(r^n-1)}{r-1} 
+\boxed{S_n = \frac{a(1-r^n)}{1-r}}, \qquad r \neq 1
 $$
 
-### Example
+If $r = 1$, every term equals $a$, so $S_n = na$.
 
-Find the sum:
-
-$$
- 2+6+18+54+162 
-$$
-
-Here, $a=2$, $r=3$, and $n=5$.
-
-Using the formula:
+**Example:** $2 + 6 + 18 + 54 + 162$ has $a = 2$, $r = 3$, $n = 5$:
 
 $$
- S_5=\frac{2(1-3^5)}{1-3} 
+S_5 = \frac{2(1-3^5)}{1-3} = \frac{2(1-243)}{-2} = \boxed{242}
 $$
 
-$$
- =\frac{2(1-243)}{-2} 
-$$
+> [!proof]- Derivation: multiply by $r$ and subtract
+> Write the sum and a copy shifted by one power of $r$:
+>
+> $$
+> S_n = a + ar + ar^2 + \cdots + ar^{n-1}
+> $$
+>
+> $$
+> rS_n = \phantom{a +{}} ar + ar^2 + \cdots + ar^{n-1} + ar^n
+> $$
+>
+> Subtract: every middle term cancels (telescoping), leaving only the ends:
+>
+> $$
+> S_n - rS_n = a - ar^n
+> $$
+>
+> Factor and divide by $1 - r$ (allowed since $r \neq 1$):
+>
+> $$
+> S_n = \frac{a(1-r^n)}{1-r}
+> $$
+
+---
+
+## 4. Infinite sum
+
+Let $n \to \infty$ in the finite formula. Everything hinges on $r^n$:
+
+- If $|r| < 1$, then $r^n \to 0$, so $S_n \to \dfrac{a}{1-r}$.
+- If $|r| \ge 1$, then $r^n$ does not shrink, so the partial sums never settle.
 
 $$
- \boxed{S_5=242} 
+\boxed{S_\infty = \frac{a}{1-r}} \qquad \text{only when } |r| < 1
 $$
 
-If $r=1$, every term equals $a$, so $S_n=na$.
+**Check with the toy example:** $a = 100$, $r = \frac12$ gives $S_\infty = \frac{100}{1/2} = ₹200$. ✓
 
-## 3. Sum of an Infinite Geometric Series
+| Common ratio | Behaviour | Example |
+| :--- | :--- | :--- |
+| $\lvert r\rvert < 1$ | converges to $\frac{a}{1-r}$ | $1 + \frac12 + \frac14 + \cdots = 2$ |
+| $r = 1$ | diverges (unless $a = 0$) | $1 + 1 + 1 + \cdots$ |
+| $r > 1$ | diverges to $\infty$ | $1 + 2 + 4 + 8 + \cdots$ |
+| $r = -1$ | partial sums oscillate $1, 0, 1, 0, \dots$ | $1 - 1 + 1 - 1 + \cdots$ |
+| $r < -1$ | oscillates with growing size | $1 - 2 + 4 - 8 + \cdots$ |
 
-An infinite geometric series has infinitely many terms:
+```desmos-graph
+left=-1.5; right=1.5;
+top=8; bottom=-1;
+---
+y=\frac{1}{1-x}|BLUE
+y=1+x+x^2+x^3|GREEN|dashed
+y=1+x+x^2+x^3+x^4+x^5+x^6+x^7|PURPLE|dashed
+x=1|GRAY|dotted
+x=-1|GRAY|dotted
+```
 
-$$
- a+ar+ar^2+ar^3+\cdots 
-$$
+The partial sums hug $\frac{1}{1-x}$ inside $(-1, 1)$ and peel away outside it.
 
-Its sum is finite only when the common ratio satisfies:
+---
 
-$$
- \boxed{|r|<1} 
-$$
+## 5. Geometric series as a power series
 
-In that case:
-
-$$
- \boxed{S_\infty=\frac{a}{1-r}} 
-$$
-
-### Example
-
-Find the sum:
-
-$$
- 1+\frac12+\frac14+\frac18+\cdots 
-$$
-
-Here, $a=1$ and $r=\frac12$.
-
-Since $\left|\frac12\right|<1$, the series converges.
+Set $a = 1$ and $r = x$:
 
 $$
- S_\infty=\frac{1}{1-\frac12} 
+\boxed{\frac{1}{1-x} = 1 + x + x^2 + x^3 + \cdots = \sum_{n=0}^{\infty} x^n}, \qquad |x| < 1
 $$
 
-$$
- \boxed{S_\infty=2} 
-$$
+This is the **Maclaurin series** of $\frac{1}{1-x}$ (see [[Taylor series]]), and its radius of convergence is exactly $1$ because the function blows up at $x = 1$ (see [[Taylor series convergence and remainder]]).
 
-Although there are infinitely many terms, their sum approaches $2$.
+Swapping $x \to -x$ gives $\frac{1}{1+x} = 1 - x + x^2 - x^3 + \cdots$.
 
-## 4. Convergence and Divergence
+> [!example]- Additional example: $\sum n x^n$ by differentiating
+> Differentiate both sides of $\sum_{n=0}^{\infty} x^n = \frac{1}{1-x}$ term by term (legal inside $|x| < 1$):
+>
+> $$
+> \sum_{n=1}^{\infty} n x^{n-1} = \frac{1}{(1-x)^2}
+> $$
+>
+> Multiply by $x$:
+>
+> $$
+> \boxed{\sum_{n=1}^{\infty} n x^n = \frac{x}{(1-x)^2}}
+> $$
+>
+> At $x = \frac12$: $\sum \frac{n}{2^n} = \frac{1/2}{1/4} = 2$, the sum used in the [[St. Petersburg Paradox]] and for the mean of a geometric random variable.
 
-The behavior of an infinite geometric series depends on its common ratio.
+> [!question]- Quick sanity check
+> Does $\sum_{n=0}^{\infty} \left(\frac{3}{2}\right)^n$ equal $\frac{1}{1 - 3/2} = -2$?
+>
+> **No.** $|r| = 1.5 \ge 1$, so the series diverges to $\infty$. The formula $\frac{a}{1-r}$ only applies when $|r| < 1$; outside that it outputs a meaningless number.
 
-|Common ratio|Behavior|Example|
-|---|---|---|
-|$\lvert r\rvert<1$|Converges to a finite sum|$1+\frac12+\frac14+\cdots$|
-|$r=1$|Diverges, unless all terms are zero|$1+1+1+\cdots$|
-|$r>1$|Diverges for $a\neq0$|$1+2+4+8+\cdots$|
-|$r\leq -1$|Diverges for $a\neq0$|$1-1+1-1+\cdots$|
+---
 
-Important: For $r=-1$, the partial sums oscillate rather than approaching a single value.
+## Common mistakes
 
-## 5. Derivation of the Infinite Sum Formula
+- **Using $\frac{a}{1-r}$ when $|r| \ge 1$:** The formula happily returns a number, but the series diverges.
+- **Off-by-one in $n$:** $S_n$ has $n$ terms, $a$ through $ar^{n-1}$. The last exponent is $n-1$, not $n$.
+- **Wrong first term:** For $\sum_{k=1}^{\infty} (1-p)^{k-1}p$, the first term is $a = p$ (at $k = 1$), not $p(1-p)$.
+- **Confusing ratio with difference:** $2, 5, 8, 11$ is arithmetic (add $3$), not geometric.
 
-Start with:
+## Related notes
 
-$$
- S=a+ar+ar^2+ar^3+\cdots 
-$$
-
-Multiply both sides by $r$:
-
-$$
- rS=ar+ar^2+ar^3+\cdots 
-$$
-
-Subtract the second equation from the first:
-
-$$
- S-rS=a 
-$$
-
-Factor out $S$:
-
-$$
- S(1-r)=a 
-$$
-
-Therefore:
-
-$$
- S=\frac{a}{1-r} 
-$$
-
-This derivation is valid for the infinite sum when $|r|<1$, so that the terms tend to zero and the series converges.
-
-## 6. Connection to Taylor Series
-
-Geometric series are particularly useful in calculus because they provide expansions for functions.
-
-For $|x|<1$:
-
-$$
- \boxed{\frac{1}{1-x}=1+x+x^2+x^3+\cdots} 
-$$
-
-This follows directly from the infinite geometric series formula by taking $a=1$ and $r=x$.
-
-For example, replacing $x$ with $-x$ gives:
-
-$$
- \boxed{\frac{1}{1+x}=1-x+x^2-x^3+\cdots} 
-$$
-
-This is a Maclaurin series, which is a special type of [[Taylor series|Taylor series]].
-
-## Key Takeaways
-
-- A geometric series has a constant ratio between consecutive terms.
-    
-- Finite sum: $\displaystyle S_n=\frac{a(1-r^n)}{1-r}$.
-    
-- Infinite sum: $\displaystyle S_\infty=\frac{a}{1-r}$, provided $|r|<1$.
-    
-- Geometric series are fundamental to understanding Taylor series, power series, and convergence in calculus.
-- In probability, geometric series govern waiting-time PMFs and explain why the [[St. Petersburg Paradox]] has infinite expectation at $p = \frac{1}{2}$ (sitting right on the $2(1-p) = 1$ divergence boundary).
+- [[Taylor series]] — $\frac{1}{1-x} = \sum x^n$ is the simplest Maclaurin series, and a template for building others by substitution.
+- [[Taylor series convergence and remainder]] — the $|x| < 1$ condition is a radius of convergence, caused by the singularity at $x = 1$.
+- [[Probability Mass Function (PMF)]] — the geometric series proves the geometric PMF sums to $1$.
+- [[St. Petersburg Paradox]] — sits exactly on the divergence boundary $r = 1$, which is why its expected payout is infinite.
