@@ -18,6 +18,8 @@ The condition inside parentheses must be true or false. Braces make it clear whi
 
 Use `==` for equality, not `=` (which assigns). Combine conditions with `&&` (both true), `||` (either true), and `!` (not).
 
+When one value is compared against many fixed options, a [[Switch statements|`switch`]] is often clearer than a long `else if` chain.
+
 ## `while`: repeat while a condition is true
 
 ```cpp

@@ -10,6 +10,7 @@ Use this folder as a revision guide. Read the notes in this order, and try the s
 4. [[Operators]] — calculations and comparisons
 5. [[Input and output]] — reading from and writing to the console
 6. [[Conditions and loops]] — choosing and repeating actions
+   - [[Switch statements]] — choosing among many exact values
 7. [[Functions and scope]] — splitting a program into reusable pieces
 8. [[Pointers and references]] — referring to objects and understanding lifetime
 9. [[Strings and collections]] — text, arrays, and vectors

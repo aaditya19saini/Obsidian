@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Calculus/Change of variables in multiple integrals.md",
+                "file": "Calculus/Fundamental theorem of calculus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Change of variables in multiple integrals"
+              "title": "Fundamental theorem of calculus"
             }
           }
         ]
@@ -186,14 +186,15 @@
   },
   "active": "2b32181915015322",
   "lastOpenFiles": [
-    "Calculus/Even and odd functions.md",
     "Calculus/even_odd_functions.svg",
+    "Calculus/Even and odd functions.md",
+    "Calculus/Change of variables in multiple integrals.md",
+    "Cpp/Switch statements.md",
     "Calculus/Gaussian integral.md",
     "Calculus/Taylor series.md",
     "Calculus/Taylor series convergence and remainder.md",
     "Calculus/u-substitution.md",
     "Calculus/Gaussian integral.md.tmp.995741.1666a2b9636f",
-    "Calculus/Change of variables in multiple integrals.md",
     "Calculus/Change of variables in multiple integrals.md.tmp.995741.25ca1179ce7e",
     "Calculus/u-substitution.md.tmp.995741.ed8f93c53a50",
     "Probability/Box-Muller transform.md",
@@ -219,7 +220,6 @@
     "Probability/Independence and conditional independence.md",
     "Probability/Independence.md",
     "Probability/Untitled.md",
-    "Probability/Variance and Covariance.md",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
     "Probability/lotus_two_paths.svg",
