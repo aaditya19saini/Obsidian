@@ -28,7 +28,7 @@ if (!(std::cin >> number)) {
 }
 ```
 
-`std::cerr` is the standard error output stream. A nonzero return from `main` conventionally signals failure.
+`std::cerr` is the standard error output stream. A nonzero return from `main` conventionally signals failure; [[cstdlib|`<cstdlib>`]] names these codes `EXIT_SUCCESS` and `EXIT_FAILURE`.
 
 For files, check that opening succeeded before reading or writing:
 
