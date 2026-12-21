@@ -117,3 +117,4 @@ Push the radius to $\infty$ and you get $\pi$: that is the [[Gaussian integral]]
 - [[Box-Muller transform]] — polar change of variables turns two Gaussians into an independent radius and angle.
 - [[Rayleigh distribution]] — the radius density $r\,e^{-r^2/2}$ gets its leading $r$ from the polar Jacobian.
 - [[Taylor series]] — the Jacobian matrix is the first-order Taylor approximation of a multivariable map.
+- [[Parametric differentiation]] — the 1D curve case of describing coordinates through a new variable, where the Jacobian shrinks to the ratio $\frac{dy/dt}{dx/dt}$.

@@ -118,3 +118,5 @@ Rearranged, $du = g'(x)\,dx$ says **"a tiny $dx$ becomes a tiny $du$ stretched b
 - [[Jacobian transformation]] — probability's version: $f_Y(y) = f_X(x)\left|\frac{dx}{dy}\right|$ is u-substitution applied to a density.
 - [[Rayleigh distribution]] — its CDF is the canonical worked example above.
 - [[Gaussian integral]] — the last step after polar coordinates is the substitution $u = r^2/2$.
+- [[Implicit differentiation]] — the chain rule run forwards: differentiating $\sin y$ attaches the $y'$ that u-substitution absorbs into $du$.
+- [[Parametric differentiation]] — $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$ is the chain rule rearranged, the same identity behind $du = g'(x)\,dx$.

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probability/Rayleigh distribution.md",
+                "file": "Calculus/Parametric differentiation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rayleigh distribution"
+              "title": "Parametric differentiation"
             }
           }
         ],
@@ -203,6 +203,8 @@
   },
   "active": "b9cbd0c4c5d08f46",
   "lastOpenFiles": [
+    "Calculus/Implicit differentiation.md",
+    "Probability/Rayleigh distribution.md",
     "Probability/Box-Muller transform.md",
     "Cpp/cstdlib.md",
     "Calculus/Fundamental theorem of calculus.md",
@@ -225,7 +227,6 @@
     "Calculus",
     "Personal/Session memory.md",
     "Tracker.md",
-    "Probability/Rayleigh distribution.md",
     "Probability/Binomial probability.md",
     "Cpp/Assertions.md",
     "Personal/Inversion.md",
@@ -238,7 +239,6 @@
     "Probability/Probability Density Function (PDF).md",
     "Probability/Independence and conditional independence.md",
     "Probability/Independence.md",
-    "Probability/Untitled.md",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
     "Probability/lotus_two_paths.svg",
