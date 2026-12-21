@@ -4,3 +4,5 @@
  3. understand the "why" associations work
  ![[Pasted image 20261019155928.png]]
 ## intelligence is only in your hands once you believe it 
+
+- See [[Math notes for long-term memory]] — this loop is the self-explanation step of retrieval-ready math notes.

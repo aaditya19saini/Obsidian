@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -203,6 +204,9 @@
   },
   "active": "b9cbd0c4c5d08f46",
   "lastOpenFiles": [
+    "Personal/Math notes for long-term memory.md.tmp.2929254.ef64a27901d7",
+    "Personal/Math notes for long-term memory.md",
+    "Personal/Math notes for long-term memory.md.tmp.2929254.3e93af69dba1",
     "Calculus/Implicit differentiation.md",
     "Probability/Rayleigh distribution.md",
     "Probability/Box-Muller transform.md",
@@ -237,13 +241,10 @@
     "Personal/Intuition.md",
     "Probability/General normal distribution PDF.md",
     "Probability/Probability Density Function (PDF).md",
-    "Probability/Independence and conditional independence.md",
-    "Probability/Independence.md",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
     "Probability/lotus_two_paths.svg",
     "Easebuzz/BVP Portfolio AI Playbook Part 1 (1).pdf",
-    "Easebuzz/BVP_Portfolio_AI_Playbook Part 2 (1).pdf",
     "Cpp/lvalue_reference_memory.svg",
     "Probability/jacobian_gaussian_scaling.svg",
     "Probability/Pasted image 20261015225156.png",

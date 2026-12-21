@@ -140,3 +140,17 @@ $$
 - [[Implicit differentiation]] — another way to get $dy/dx$ when $y = f(x)$ isn't handy. The circle gives the same slope by both methods.
 - [[u-substitution]] — the same chain rule $\frac{dy}{dt} = \frac{dy}{dx}\frac{dx}{dt}$ that this formula rearranges.
 - [[Change of variables in multiple integrals]] — the multivariable version of "describe things through a new variable", where derivative ratios become a Jacobian.
+- [[Math notes for long-term memory]] — uses this note as the worked example of writing recall prompts.
+
+## Recall prompts
+
+- Parametric $\frac{dy}{dx}$ formula?::$\dfrac{dy/dt}{dx/dt}$
+- Why can you divide $dy/dt$ by $dx/dt$?::Chain rule: $\frac{dy}{dt} = \frac{dy}{dx}\cdot\frac{dx}{dt}$
+- When is a parametric tangent vertical?::$dx/dt = 0$ (with $dy/dt \neq 0$)
+- Parametric $\frac{d^2y}{dx^2}$: differentiate what, divide by what?::$\frac{d}{dt}\!\left(\frac{dy}{dx}\right)$, divided by $\frac{dx}{dt}$ once
+- Counterexample to $\frac{d^2y}{dx^2} = \frac{d^2y/dt^2}{d^2x/dt^2}$?::$x = t^2,\ y = t^3$ gives $\frac{3}{4t}$, not $3t$
+- First move before differentiating $x = a\{\cos t + \tfrac12\log\tan^2\tfrac t2\}$?::Use $\log u^2 = 2\log u$, so $x = a\{\cos t + \log\tan\tfrac t2\}$
+- $\frac{d}{dt}\tan\frac t2$?::$\tfrac12\sec^2\frac t2$ (inner chain-rule factor $\tfrac12$)
+- Identity that collapses $\frac{1}{2\sin(t/2)\cos(t/2)}$?::$\sin t = 2\sin\frac t2\cos\frac t2$, so it equals $\frac{1}{\sin t}$
+- $\frac{dy}{dx}$ for $x = a\{\cos t + \log\tan\tfrac t2\},\ y = a\sin t$?::$\tan t$
+- $\frac{dy}{dx}$ for the cycloid $x = a(\theta - \sin\theta),\ y = a(1 - \cos\theta)$?::$\cot\frac\theta2$

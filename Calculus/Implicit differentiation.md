@@ -131,3 +131,15 @@ $$
 
 - [[Parametric differentiation]] — the other way to get $dy/dx$ without writing $y = f(x)$. There, both $x$ and $y$ depend on a third variable $t$.
 - [[u-substitution]] — built on the same chain rule. Here it attaches $y'$, and there it's run backwards to undo it.
+
+## Recall prompts
+
+- Implicit differentiation: differentiate with respect to what, and how do you treat $y$?::Both sides with respect to $x$; treat $y$ as an unknown function $y(x)$
+- Why does $\frac{d}{dx}\sin y$ pick up a $y'$?::Chain rule: outer derivative $\cos y$ times inner derivative $y'$
+- $\frac{d}{dx}\left(y^3\right)$?::$3y^2\,y'$
+- $\frac{d}{dx}(xy)$?::$y + x\,y'$ (product rule)
+- Slope of $x^2 + y^2 = 25$ by implicit differentiation?::$y' = -\dfrac{x}{y}$
+- $\frac{dy}{dx}$ for $y + \sin y + \cos x = 0$?::$\dfrac{\sin x}{1 + \cos y}$
+- Shortcut for $y'$ on a curve $F(x, y) = 0$?::$y' = -\dfrac{F_x}{F_y}$, valid where $F_y \neq 0$
+- Where is $y'$ undefined on $x^2 + y^2 = 25$, and what does it mean geometrically?::At $(\pm 5, 0)$, where $y = 0$: the tangent is vertical
+- Why may an implicit derivative contain $y$ as well as $x$?::The slope depends on the point, and naming a point on the curve needs both coordinates
