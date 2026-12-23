@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Calculus/Parametric differentiation.md",
+                "file": "Calculus/u-substitution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Parametric differentiation"
+              "title": "u-substitution"
             }
           }
         ],
@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -204,6 +203,7 @@
   },
   "active": "b9cbd0c4c5d08f46",
   "lastOpenFiles": [
+    "Calculus/Parametric differentiation.md",
     "Personal/Math notes for long-term memory.md.tmp.2929254.ef64a27901d7",
     "Personal/Math notes for long-term memory.md",
     "Personal/Math notes for long-term memory.md.tmp.2929254.3e93af69dba1",
@@ -244,7 +244,6 @@
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
     "Probability/lotus_two_paths.svg",
-    "Easebuzz/BVP Portfolio AI Playbook Part 1 (1).pdf",
     "Cpp/lvalue_reference_memory.svg",
     "Probability/jacobian_gaussian_scaling.svg",
     "Probability/Pasted image 20261015225156.png",
