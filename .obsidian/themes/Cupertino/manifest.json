@@ -1,8 +1,8 @@
 {
   "name": "Cupertino",
-  "version": "2.5.3",
-  "minAppVersion": "1.4.0",
+  "version": "4.1.2",
+  "minAppVersion": "1.14.0",
   "author": "Alexis C",
-  "authorUrl": "https://github.com/aaaaalexis",
-  "fundingUrl": "https://www.buymeacoffee.com/sevenaxis"
+  "authorUrl": "https://github.com/svnaxis",
+  "fundingUrl": "https://www.buymeacoffee.com/svnaxis"
 }

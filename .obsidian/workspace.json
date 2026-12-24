@@ -4,39 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "0588708d7ec812df",
+        "id": "6d1a73117f38fdd8",
         "type": "tabs",
         "children": [
           {
-            "id": "5c7c0e0e170376e5",
+            "id": "7061674af2564066",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Cpp/cstdlib.md",
-                "mode": "source",
-                "source": false
+                "file": "Time series analysis/Time_Series_Analysis__Unit_1.pdf"
               },
-              "icon": "lucide-file",
-              "title": "cstdlib"
-            }
-          },
-          {
-            "id": "b9cbd0c4c5d08f46",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Calculus/Integration using trigonometric identities.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Integration using trigonometric identities"
+              "icon": "lucide-file-text",
+              "title": "Time_Series_Analysis__Unit_1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,8 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -202,12 +184,18 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b9cbd0c4c5d08f46",
+  "active": "7061674af2564066",
   "lastOpenFiles": [
+    "Time series analysis/time series analysis.pdf",
+    "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
+    "Cpp/cstdlib.md",
+    "Time series analysis",
+    "Calculus/Integration using trigonometric identities.md",
+    "ML/Linear Regression.md",
+    "DSA/Array Basics.md",
     "Calculus/Pasted image 20261224093254.png",
     "Calculus/Integration using standard forms.md",
     "Calculus/u-substitution.md",
-    "Calculus/Integration using trigonometric identities.md",
     "Calculus/Integration by parts.md",
     "Calculus/Integration by partial fractions.md",
     "Calculus/Implicit differentiation.md",
@@ -218,7 +206,6 @@
     "Personal/Math notes for long-term memory.md.tmp.2929254.3e93af69dba1",
     "Probability/Rayleigh distribution.md",
     "Probability/Box-Muller transform.md",
-    "Cpp/cstdlib.md",
     "Calculus/Fundamental theorem of calculus.md",
     "Cpp/cstdlib.md.tmp.1640970.ca152bd15d40",
     "Calculus/even_odd_functions.svg",
@@ -233,14 +220,10 @@
     "Calculus/u-substitution.md.tmp.995741.ed8f93c53a50",
     "Calculus/Fundamental theorem of calculus.md.tmp.995741.6aff1b957d1a",
     "Calculus/Fundamental theorem of calculus.md.tmp.995741.71fe58b201ea",
-    "Calculus/Geometric series.md.tmp.995741.36e5d80b715b",
     "Calculus/Geometric series.md",
-    "Calculus",
     "Personal/Session memory.md",
     "Tracker.md",
     "Probability/Binomial probability.md",
-    "Cpp/Assertions.md",
-    "Personal/Inversion.md",
     "Personal/Pasted image 20261019155928.png",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
@@ -249,7 +232,6 @@
     "Probability/jacobian_gaussian_scaling.svg",
     "Probability/Pasted image 20261015225156.png",
     "Probability/Pasted image 20261017173231.png",
-    "Probability/covariance_quadrants.svg",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
