@@ -120,3 +120,20 @@ Rearranged, $du = g'(x)\,dx$ says **"a tiny $dx$ becomes a tiny $du$ stretched b
 - [[Gaussian integral]] — the last step after polar coordinates is the substitution $u = r^2/2$.
 - [[Implicit differentiation]] — the chain rule run forwards: differentiating $\sin y$ attaches the $y'$ that u-substitution absorbs into $du$.
 - [[Parametric differentiation]] — $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$ is the chain rule rearranged, the same identity behind $du = g'(x)\,dx$.
+
+## Choosing a method in UMA006 Lecture 10
+
+Start with the substitution test from pp. 5–7. In $\int\sin(kx)\,dx$, the inner derivative $k$ is constant. For $k\ne0$, setting $u=kx$ gives
+
+$$
+\int\sin(kx)\,dx=\frac1k\int\sin u\,du=-\frac{\cos(kx)}k+C.
+$$
+
+If the substitution leaves you stuck, look at the structure of the integrand.
+
+- [[Integration using trigonometric identities]] — save a sine or cosine factor to supply the differential.
+- [[Integration using standard forms]] — compare the numerator with the derivative of the denominator.
+- [[Integration by partial fractions]] — split a rational function when no single substitution fits.
+- [[Integration by parts]] — try differentiating one factor when that simplifies the product.
+
+*Thomas’ Calculus §5.5, p. 339*
