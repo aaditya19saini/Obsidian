@@ -11,12 +11,17 @@
             "id": "7061674af2564066",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Time series analysis/Time_Series_Analysis__Unit_1.pdf"
+                "file": "Time series analysis/TIME SERIES ANALYSIS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-file-text",
-              "title": "Time_Series_Analysis__Unit_1"
+              "icon": "lucide-file",
+              "title": "TIME SERIES ANALYSIS"
             }
           }
         ]
@@ -186,8 +191,9 @@
   },
   "active": "7061674af2564066",
   "lastOpenFiles": [
-    "Time series analysis/time series analysis.pdf",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
+    "Time series analysis/TIME SERIES ANALYSIS.md",
+    "Time series analysis/time series analysis.pdf",
     "Cpp/cstdlib.md",
     "Time series analysis",
     "Calculus/Integration using trigonometric identities.md",
@@ -219,11 +225,9 @@
     "Calculus/Change of variables in multiple integrals.md.tmp.995741.25ca1179ce7e",
     "Calculus/u-substitution.md.tmp.995741.ed8f93c53a50",
     "Calculus/Fundamental theorem of calculus.md.tmp.995741.6aff1b957d1a",
-    "Calculus/Fundamental theorem of calculus.md.tmp.995741.71fe58b201ea",
     "Calculus/Geometric series.md",
     "Personal/Session memory.md",
     "Tracker.md",
-    "Probability/Binomial probability.md",
     "Personal/Pasted image 20261019155928.png",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
