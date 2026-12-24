@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Calculus/u-substitution.md",
+                "file": "Calculus/Integration using trigonometric identities.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "u-substitution"
+              "title": "Integration using trigonometric identities"
             }
           }
         ],
@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -201,12 +202,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2b32181915015322",
+  "active": "b9cbd0c4c5d08f46",
   "lastOpenFiles": [
+    "Calculus/Pasted image 20261224093254.png",
+    "Calculus/Integration using standard forms.md",
     "Calculus/u-substitution.md",
     "Calculus/Integration using trigonometric identities.md",
     "Calculus/Integration by parts.md",
-    "Calculus/Integration using standard forms.md",
     "Calculus/Integration by partial fractions.md",
     "Calculus/Implicit differentiation.md",
     "Calculus/L'Hôpital's rule.md",
@@ -239,7 +241,6 @@
     "Probability/Binomial probability.md",
     "Cpp/Assertions.md",
     "Personal/Inversion.md",
-    "Projects/dcf_background_knowledge.md",
     "Personal/Pasted image 20261019155928.png",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",

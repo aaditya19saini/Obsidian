@@ -70,3 +70,6 @@ $$
 - [[Integration using standard forms]] — rewriting tangent as a quotient exposes a logarithmic derivative.
 
 *UMA006 Lecture 10, pp. 7–12 · Thomas’ Calculus §8.3*
+
+
+![[Pasted image 20261224093254.png]]
