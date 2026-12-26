@@ -11,20 +11,28 @@
             "id": "7061674af2564066",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Time series analysis/TIME SERIES ANALYSIS.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Time series analysis/time series analysis.pdf"
               },
-              "icon": "lucide-file",
-              "title": "TIME SERIES ANALYSIS"
+              "icon": "lucide-file-text",
+              "title": "time series analysis"
+            }
+          },
+          {
+            "id": "488ef824ff425a4d",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Time series analysis/Time_Series_Analysis__Unit_1.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Time_Series_Analysis__Unit_1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,11 +197,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "7061674af2564066",
+  "active": "a3bb4250c44955e7",
   "lastOpenFiles": [
-    "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
-    "Time series analysis/TIME SERIES ANALYSIS.md",
     "Time series analysis/time series analysis.pdf",
+    "Time series analysis/TIME SERIES ANALYSIS.md",
+    "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
     "Cpp/cstdlib.md",
     "Time series analysis",
     "Calculus/Integration using trigonometric identities.md",
