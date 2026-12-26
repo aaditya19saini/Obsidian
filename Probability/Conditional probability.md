@@ -126,3 +126,7 @@ P(A\cap B)=P(A\mid B)P(B)
 $$
 
 Conditional probability updates a probability using known information. Independence is the special case where the information does not change the probability.
+
+## Related notes
+
+- [[Joint probability distributions]] shows how conditioning works from a joint table or density.

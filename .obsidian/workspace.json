@@ -23,6 +23,16 @@
               "icon": "lucide-file",
               "title": "01 Time series and stationarity"
             }
+          },
+          {
+            "id": "1f8aefc414b0e88c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
         ]
       }
@@ -191,8 +201,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2b32181915015322",
+  "active": "e655bdbfcef0fa5f",
   "lastOpenFiles": [
+    "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
+    "Probability/Joint probability distributions.md",
     "Time series analysis/Simple additive decomposition model.md",
     "Time series analysis/TMA-1_notes.pdf",
     "Time series analysis/TMA-1 study guide/TMA-1 Study Guide.md",
@@ -205,7 +217,6 @@
     "Time series analysis/TMA-1 study guide/04 Lag operators and Wold representation.md",
     "Time series analysis/TMA-1 study guide/03 Linear projection and OLS.md",
     "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
-    "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
     "Time series analysis/TMA-1 study guide",
     "Time series analysis/TIME SERIES ANALYSIS.md",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",

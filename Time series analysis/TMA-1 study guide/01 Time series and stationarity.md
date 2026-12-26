@@ -20,7 +20,7 @@ $$
 (X_{t_1},\ldots,X_{t_k})\overset{d}{=}(X_{t_1+h},\ldots,X_{t_k+h})
 $$
 
-Here $\overset{d}{=}$ means equality in distribution. The shift $h$ can be any admissible integer.
+Here $\overset{d}{=}$ means equality in distribution. The ==🟡shift $h$ can be any admissible integer.==
 
 ## Weak stationarity
 
