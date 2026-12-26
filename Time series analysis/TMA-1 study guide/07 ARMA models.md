@@ -2,6 +2,14 @@
 
 An ARMA model uses both past values and past innovations. The AR order $p$ counts observation lags and the MA order $q$ counts innovation lags.
 
+## Notation guide
+
+- $p$ — AR order; $q$ — MA order.
+- $\phi_i$ — weight on observation lag $i$; $\theta_j$ — weight on innovation lag $j$.
+- $X_t$ — current value; $\mu$ — series mean; $\eta_t$ — new innovation.
+- $L$ — lag operator; $\phi(L)$ — AR polynomial; $\theta(L)$ — MA polynomial.
+- $\psi(L)$ — innovation-response filter; $\psi_j$ — response $j$ periods after a unit innovation.
+
 ## Model
 
 $$

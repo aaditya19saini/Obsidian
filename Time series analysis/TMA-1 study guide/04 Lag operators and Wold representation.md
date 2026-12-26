@@ -2,6 +2,16 @@
 
 A lag operator lets us write past observations compactly. Wold representation explains how a stationary series can be built from present and past innovations plus a deterministic part.
 
+## Notation guide
+
+- $L$ — lag operator; $L^j$ moves a value $j$ periods back.
+- $L^{-j}$ — lead operator, moving $j$ periods forward.
+- $\eta_t$ — innovation at time $t$.
+- $\psi_j$ — response at lag $j$ to a unit innovation; $\psi_0=1$ under the usual normalization.
+- $\psi(L)$ — filter made from the coefficients $\psi_j$; $\psi(L)^{-1}$ is its inverse when it exists.
+- $v_t$ — linearly deterministic component; $\mu$ — mean.
+- $\psi(1)$ — sum of impulse-response coefficients when the sum converges.
+
 ## Lag operator
 
 $$

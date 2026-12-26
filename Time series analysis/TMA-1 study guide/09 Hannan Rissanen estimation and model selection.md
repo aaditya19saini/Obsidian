@@ -2,6 +2,17 @@
 
 ARMA fitting is harder than AR fitting because past innovations are unknown. Hannan–Rissanen first approximates innovations with residuals from a longer AR model, then uses them in a regression.
 
+## Notation guide
+
+- $p,q$ — AR and MA orders; $m$ — order of the preliminary AR fit; $m_{\max}$ — largest preliminary order considered.
+- $N$ — number of usable observations in a comparison.
+- $RSS_m$ — residual sum of squares for AR($m$).
+- $\hat\sigma_m^2$ — estimated residual variance for that AR fit.
+- $\hat\eta_t$ — estimated innovation; $\hat e_t$ — residual from a candidate model.
+- $\phi_i,\theta_j$ — AR and MA coefficients; $\mu$ — mean used for centering.
+- AIC and BIC — model-selection scores; lower is preferred on the same sample.
+- $\log$ — natural logarithm in these formulas.
+
 ## Step 0
 
 Check stationarity. Difference or transform if appropriate, then center the stationary series.

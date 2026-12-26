@@ -4,6 +4,16 @@ A time series records values in time order. A stochastic process describes the r
 
 For example, daily temperatures of 28, 30 and 29°C are one observed path. A model describes possible temperatures across days and their dependence.
 
+## Notation guide
+
+- $X_t$ — random variable at time $t$; $x_t$ is an observed value.
+- $t+k$ — time $k$ periods after $t$; $h$ is a shift of all time indices.
+- $P$ — probability; $E$ — expected value; $\operatorname{Var}$ — variance; $\operatorname{Cov}$ — covariance.
+- $\mu$ — mean; $\sigma_X^2$ — variance of $X_t$.
+- $\gamma(k)$ — autocovariance at lag $k$.
+- $\eta_t$ — noise or innovation at time $t$; $WN(0,\sigma^2)$ denotes white noise with mean 0 and variance $\sigma^2$.
+- $\overset{d}{=}$ — equal in distribution.
+
 ## Time series as a process
 
 Write the process as $\{X_t\}$ and an observed value as $x_t$.

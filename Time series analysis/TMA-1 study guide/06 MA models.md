@@ -2,6 +2,15 @@
 
 A moving-average process combines today's innovation with a finite number of earlier innovations. The order $q$ is the number of lagged innovations included.
 
+## Notation guide
+
+- $q$ — MA order, the number of past innovations included.
+- $\eta_t$ — current innovation; $\eta_{t-j}$ — innovation $j$ periods earlier.
+- $\theta_j$ — weight on innovation lag $j$; $\theta_0=1$.
+- $\theta(L)$ — MA lag polynomial; $L$ — lag operator.
+- $\mu$ — series mean; $\sigma^2$ — innovation variance.
+- $\gamma(k)$ — autocovariance; $\rho(k)$ — autocorrelation at lag $k$.
+
 ## Definition
 
 $$

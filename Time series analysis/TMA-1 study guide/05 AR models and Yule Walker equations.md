@@ -2,6 +2,16 @@
 
 An autoregressive model predicts the current value using previous values and a new innovation. The order $p$ tells us how many lags enter.
 
+## Notation guide
+
+- $p$ — AR order; $\phi_j$ — coefficient on observation lag $j$.
+- $X_t$ — current value; $\mu$ — stationary mean; $c$ — intercept.
+- $\eta_t$ — innovation; $\sigma_\eta^2$ — innovation variance.
+- $\phi(z)$ — AR polynomial evaluated at $z$; its roots determine the usual causal stationarity condition.
+- $\gamma(k)$ — autocovariance at lag $k$; $\rho(k)$ — autocorrelation at lag $k$.
+- A hat means estimated from data, as in $\hat\phi_j$ and $\hat\gamma(k)$.
+- $j,k$ — lag indices.
+
 ## AR(p)
 
 $$

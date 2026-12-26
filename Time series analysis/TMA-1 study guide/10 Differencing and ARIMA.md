@@ -2,6 +2,16 @@
 
 Differencing subtracts a previous observation from the current one. It can remove a stochastic trend such as a random walk.
 
+## Notation guide
+
+- $X_t$ — value at time $t$; $X_{t-1}$ — previous value.
+- $L$ — lag operator; $\Delta=1-L$ — first-difference operator.
+- $\Delta^d$ — apply differencing $d$ times.
+- $p$ — AR order; $d$ — differencing order; $q$ — MA order.
+- $\phi(L),\theta(L)$ — AR and MA lag polynomials.
+- $\eta_t$ — innovation; $c$ — constant in the model equation.
+- $a,b$ — intercept and slope in the linear-trend example.
+
 ## Difference operator
 
 $$

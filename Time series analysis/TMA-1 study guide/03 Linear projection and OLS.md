@@ -2,6 +2,17 @@
 
 To predict a value from its past, fit a weighted sum of lagged observations. Ordinary least squares (OLS) chooses weights that minimize squared prediction errors in the sample.
 
+## Notation guide
+
+- $p$ — number of observation lags in the regression.
+- $X_t$ — target; $X_{t-j}$ — predictor $j$ periods earlier.
+- $c$ — intercept; $\phi_j$ — coefficient on lag $j$.
+- $y$ — vector of observed targets; $Z$ — matrix of predictors; $\beta$ — vector of coefficients.
+- A hat means fitted or estimated, as in $\hat\beta$ and $\hat X_t$.
+- $\hat e_t$ — residual, observed minus fitted.
+- $Z^\top$ — transpose; $(Z^\top Z)^{-1}$ — inverse of $Z^\top Z$ when it exists.
+- OLS — ordinary least squares.
+
 ## Build the regression
 
 For $p$ lags, write

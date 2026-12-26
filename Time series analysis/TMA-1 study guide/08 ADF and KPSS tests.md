@@ -2,6 +2,17 @@
 
 A plot can suggest a changing level, but a statistical test helps assess a specific form of nonstationarity. ADF and KPSS start from different null hypotheses.
 
+## Notation guide
+
+- $H_0$ — null hypothesis; $H_1$ — alternative hypothesis.
+- $\Delta X_t$ — current value minus the previous value.
+- $a$ — intercept; $b$ — time-trend coefficient; $t$ — time index.
+- $\delta$ — coefficient on $X_{t-1}$ in the ADF regression; $\delta=0$ is the unit-root null.
+- $\alpha_j$ — coefficient on lagged difference $j$; $m$ — number of those lags.
+- $u_t$ — regression error.
+- p-value — compare with the chosen significance level, such as 0.05.
+- ADF — augmented Dickey–Fuller; KPSS — Kwiatkowski–Phillips–Schmidt–Shin.
+
 ## ADF
 
 The augmented Dickey–Fuller test has a unit root under the null hypothesis.

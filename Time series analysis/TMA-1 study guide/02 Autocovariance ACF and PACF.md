@@ -2,6 +2,15 @@
 
 If today's value tends to move with yesterday's value, the observations contain useful time dependence. Lag measures how far apart two observations are.
 
+## Notation guide
+
+- $X_t$ — value at time $t$; $X_{t-k}$ is the value $k$ periods earlier.
+- $k$ — lag; $n$ — number of observations; $\bar x$ — sample mean.
+- $\gamma(k)$ — population autocovariance at lag $k$; $\gamma(0)$ is the variance.
+- $\rho(k)$ — population autocorrelation at lag $k$.
+- A hat, as in $\hat\gamma(k)$ or $\hat\rho(k)$, means an estimate from data.
+- ACF — autocorrelation function; PACF — partial autocorrelation function.
+
 ## Autocovariance and ACF
 
 For a weakly stationary process,
