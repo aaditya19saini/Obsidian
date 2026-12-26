@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Time series analysis/Simple additive decomposition model.md",
+                "file": "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Simple additive decomposition model"
+              "title": "01 Time series and stationarity"
             }
           }
         ]
@@ -87,7 +87,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -192,8 +193,21 @@
   },
   "active": "2b32181915015322",
   "lastOpenFiles": [
-    "Time series analysis/TIME SERIES ANALYSIS.md",
     "Time series analysis/Simple additive decomposition model.md",
+    "Time series analysis/TMA-1_notes.pdf",
+    "Time series analysis/TMA-1 study guide/TMA-1 Study Guide.md",
+    "Time series analysis/TMA-1 study guide/10 Differencing and ARIMA.md",
+    "Time series analysis/TMA-1 study guide/09 Hannan Rissanen estimation and model selection.md",
+    "Time series analysis/TMA-1 study guide/08 ADF and KPSS tests.md",
+    "Time series analysis/TMA-1 study guide/07 ARMA models.md",
+    "Time series analysis/TMA-1 study guide/06 MA models.md",
+    "Time series analysis/TMA-1 study guide/05 AR models and Yule Walker equations.md",
+    "Time series analysis/TMA-1 study guide/04 Lag operators and Wold representation.md",
+    "Time series analysis/TMA-1 study guide/03 Linear projection and OLS.md",
+    "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
+    "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
+    "Time series analysis/TMA-1 study guide",
+    "Time series analysis/TIME SERIES ANALYSIS.md",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
     "Time series analysis/time series analysis.pdf",
     "Cpp/cstdlib.md",
@@ -212,24 +226,10 @@
     "Personal/Math notes for long-term memory.md.tmp.2929254.ef64a27901d7",
     "Personal/Math notes for long-term memory.md",
     "Personal/Math notes for long-term memory.md.tmp.2929254.3e93af69dba1",
-    "Probability/Rayleigh distribution.md",
-    "Probability/Box-Muller transform.md",
-    "Calculus/Fundamental theorem of calculus.md",
     "Cpp/cstdlib.md.tmp.1640970.ca152bd15d40",
     "Calculus/even_odd_functions.svg",
-    "Calculus/Even and odd functions.md",
-    "Calculus/Change of variables in multiple integrals.md",
-    "Cpp/Switch statements.md",
-    "Calculus/Gaussian integral.md",
-    "Calculus/Taylor series.md",
-    "Calculus/Taylor series convergence and remainder.md",
     "Calculus/Gaussian integral.md.tmp.995741.1666a2b9636f",
     "Calculus/Change of variables in multiple integrals.md.tmp.995741.25ca1179ce7e",
-    "Calculus/u-substitution.md.tmp.995741.ed8f93c53a50",
-    "Calculus/Fundamental theorem of calculus.md.tmp.995741.6aff1b957d1a",
-    "Calculus/Geometric series.md",
-    "Personal/Session memory.md",
-    "Tracker.md",
     "Personal/Pasted image 20261019155928.png",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
