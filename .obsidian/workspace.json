@@ -8,31 +8,23 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7061674af2564066",
+            "id": "e655bdbfcef0fa5f",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Time series analysis/time series analysis.pdf"
+                "file": "Time series analysis/Simple additive decomposition model.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-file-text",
-              "title": "time series analysis"
-            }
-          },
-          {
-            "id": "488ef824ff425a4d",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Time series analysis/Time_Series_Analysis__Unit_1.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Time_Series_Analysis__Unit_1"
+              "icon": "lucide-file",
+              "title": "Simple additive decomposition model"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -45,21 +37,6 @@
         "id": "ac04c713290b88a7",
         "type": "tabs",
         "children": [
-          {
-            "id": "a3bb4250c44955e7",
-            "type": "leaf",
-            "state": {
-              "type": "file-explorer",
-              "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
-            }
-          },
           {
             "id": "6f0332e626b5ab80",
             "type": "leaf",
@@ -89,8 +66,24 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "727d6e920d23870e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -197,11 +190,12 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "a3bb4250c44955e7",
+  "active": "2b32181915015322",
   "lastOpenFiles": [
-    "Time series analysis/time series analysis.pdf",
     "Time series analysis/TIME SERIES ANALYSIS.md",
+    "Time series analysis/Simple additive decomposition model.md",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
+    "Time series analysis/time series analysis.pdf",
     "Cpp/cstdlib.md",
     "Time series analysis",
     "Calculus/Integration using trigonometric identities.md",

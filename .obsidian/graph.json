@@ -1,11 +1,11 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": true,
   "showAttachments": true,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
       "query": "file:\"Linear regression\"",
@@ -46,6 +46,6 @@
   "repelStrength": 4.69867211440245,
   "linkStrength": 0.0821874754459024,
   "linkDistance": 192,
-  "scale": 0.5713336589120568,
-  "close": true
+  "scale": 0.5713336589120566,
+  "close": false
 }
