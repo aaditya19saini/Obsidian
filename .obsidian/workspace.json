@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
+                "file": "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01 Time series and stationarity"
+              "title": "02 Autocovariance ACF and PACF"
             }
           },
           {
@@ -204,6 +204,7 @@
   "active": "2b32181915015322",
   "lastOpenFiles": [
     "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
+    "Probability/Second moments.md",
     "Probability/Joint probability distributions.md",
     "Time series analysis/Simple additive decomposition model.md",
     "Time series analysis/TMA-1_notes.pdf",
@@ -235,7 +236,6 @@
     "Calculus/L'Hôpital's rule.md",
     "Calculus/Parametric differentiation.md",
     "Personal/Math notes for long-term memory.md.tmp.2929254.ef64a27901d7",
-    "Personal/Math notes for long-term memory.md",
     "Personal/Math notes for long-term memory.md.tmp.2929254.3e93af69dba1",
     "Cpp/cstdlib.md.tmp.1640970.ca152bd15d40",
     "Calculus/even_odd_functions.svg",

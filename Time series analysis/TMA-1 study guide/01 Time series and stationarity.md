@@ -34,7 +34,7 @@ Here $\overset{d}{=}$ means equality in distribution. The ==🟡shift $h$ can be
 
 ## Weak stationarity
 
-A process with finite second moments is weakly stationary if
+A process with finite [[Second moments|second moments]] ($E[X_t^2]<\infty$) is weakly stationary if
 
 - $E(X_t)=\mu$ is constant.
 - $\operatorname{Var}(X_t)=\sigma_X^2$ is constant.
@@ -42,13 +42,103 @@ A process with finite second moments is weakly stationary if
 
 Strict stationarity implies weak stationarity when second moments exist. The reverse need not hold in general.
 
-## Worked example
+## Worked example, one step at a time
 
-Let $X_t=10+\eta_t$, where $\eta_t$ is independent, identically distributed noise with mean 0 and variance 4.
+Compare these two models
 
-Then $E(X_t)=10$, $\operatorname{Var}(X_t)=4$ and $\gamma(k)=0$ for $k\ne0$. This process is weakly stationary.
+$$
+X_t=10+\eta_t
+$$
 
-Now let $Z_t=10+2t+\eta_t$. Its mean is $10+2t$, so it is not weakly stationary.
+$$
+Z_t=10+2t+\eta_t
+$$
+
+For this example, imagine $\eta_t$ is independently $-2$ or $+2$ at each time, each with probability $0.5$.
+
+The noise mean is
+
+$$
+E[\eta_t]=(-2)(0.5)+(2)(0.5)=0
+$$
+
+The noise variance is
+
+$$
+\operatorname{Var}(\eta_t)=(-2)^2(0.5)+(2)^2(0.5)=4
+$$
+
+### First model — fixed level
+
+At time $t=1$, $X_1$ can be $10-2=8$ or $10+2=12$.
+
+$$
+E[X_1]=8(0.5)+12(0.5)=10
+$$
+
+At time $t=2$, the same two values are possible, so $E[X_2]=10$ too.
+
+In symbols, hold $t$ fixed and average over the possible noise values.
+
+$$
+E[X_t]=E[10+\eta_t]
+$$
+
+$$
+=10+E[\eta_t]
+$$
+
+$$
+=10+0=10
+$$
+
+The noise contributes to each possible value. Its contribution to the **mean** is zero because its positive and negative possibilities balance.
+
+The deviations from the mean are $-2$ and $+2$, so the variance is 4 at every time.
+
+For different times, the noise is independent. The covariance is therefore zero at nonzero lags. At lag zero it is 4.
+
+All three weak-stationarity conditions hold.
+
+### Second model — rising level
+
+Pick $t=3$ first. Replace $t$ with 3 before taking the mean.
+
+$$
+Z_3=10+2(3)+\eta_3=16+\eta_3
+$$
+
+The two possible values are $14$ and $18$.
+
+$$
+E[Z_3]=14(0.5)+18(0.5)=16
+$$
+
+Now use any fixed time $t$.
+
+$$
+E[Z_t]=E[10+2t+\eta_t]
+$$
+
+$$
+=10+2t+E[\eta_t]
+$$
+
+$$
+\boxed{E[Z_t]=10+2t}
+$$
+
+The terms $10$ and $2t$ stay the same while we average over noise at that fixed time.
+
+| Time $t$ | Possible values of $Z_t$ | Mean |
+|---:|---|---:|
+| 1 | 10 or 14 | 12 |
+| 2 | 12 or 16 | 14 |
+| 3 | 14 or 18 | 16 |
+
+The spread around each time's mean is still 4. Covariance at nonzero lags is still zero because the noise values are independent.
+
+The mean changes from 12 to 14 to 16. That alone is enough to show $Z_t$ is not weakly stationary.
 
 ## White noise
 
