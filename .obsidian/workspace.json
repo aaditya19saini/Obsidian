@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e655bdbfcef0fa5f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "02 Autocovariance ACF and PACF"
-            }
-          },
-          {
             "id": "1f8aefc414b0e88c",
             "type": "leaf",
             "state": {
@@ -201,8 +184,9 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2b32181915015322",
+  "active": "1f8aefc414b0e88c",
   "lastOpenFiles": [
+    "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
     "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
     "Probability/Second moments.md",
     "Probability/Joint probability distributions.md",
@@ -217,7 +201,6 @@
     "Time series analysis/TMA-1 study guide/05 AR models and Yule Walker equations.md",
     "Time series analysis/TMA-1 study guide/04 Lag operators and Wold representation.md",
     "Time series analysis/TMA-1 study guide/03 Linear projection and OLS.md",
-    "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
     "Time series analysis/TMA-1 study guide",
     "Time series analysis/TIME SERIES ANALYSIS.md",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
