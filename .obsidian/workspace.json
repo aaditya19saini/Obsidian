@@ -4,20 +4,62 @@
     "type": "split",
     "children": [
       {
-        "id": "6d1a73117f38fdd8",
+        "id": "ac466f792dba8794",
         "type": "tabs",
         "children": [
           {
-            "id": "1f8aefc414b0e88c",
+            "id": "02567e977e46614a",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Cpp/Input and output.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Input and output"
+            }
+          },
+          {
+            "id": "188299121025836c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cpp/Linking.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Linking"
+            }
+          },
+          {
+            "id": "70906aa0f6153d56",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cpp/constexpr.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "constexpr"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -80,8 +122,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b32bd60c07d0ebdd",
@@ -184,8 +225,28 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "1f8aefc414b0e88c",
+  "active": "2b32181915015322",
   "lastOpenFiles": [
+    "PPP draft notes.md",
+    "Cpp/constexpr.md",
+    "Cpp/Program state.md",
+    "Cpp/Input and output.md",
+    "Cpp/Linking.md",
+    "Pasted image 20261226225633.png",
+    "Cpp/Pasted image 20261226220601.png",
+    "Cpp/lvalue_reference_memory.svg",
+    "Cpp/Initialization.md",
+    "Cpp/Functions and scope.md",
+    "Cpp/Classes and structs.md",
+    "Cpp/Assignment operators.md",
+    "Cpp/Gem.md",
+    "Cpp/File input and output.md",
+    "Cpp/Errors and debugging.md",
+    "Cpp/cstdlib.md",
+    "Cpp/Conditions and loops.md",
+    "Cpp/Build and run.md",
+    "Cpp/Assertions.md",
+    "Cpp/20.Sams Teach Yourself C++ in 21 Days.pdf",
     "Time series analysis/TMA-1 study guide/02 Autocovariance ACF and PACF.md",
     "Time series analysis/TMA-1 study guide/01 Time series and stationarity.md",
     "Probability/Second moments.md",
@@ -197,41 +258,21 @@
     "Time series analysis/TMA-1 study guide/09 Hannan Rissanen estimation and model selection.md",
     "Time series analysis/TMA-1 study guide/08 ADF and KPSS tests.md",
     "Time series analysis/TMA-1 study guide/07 ARMA models.md",
-    "Time series analysis/TMA-1 study guide/06 MA models.md",
-    "Time series analysis/TMA-1 study guide/05 AR models and Yule Walker equations.md",
-    "Time series analysis/TMA-1 study guide/04 Lag operators and Wold representation.md",
-    "Time series analysis/TMA-1 study guide/03 Linear projection and OLS.md",
     "Time series analysis/TMA-1 study guide",
-    "Time series analysis/TIME SERIES ANALYSIS.md",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
     "Time series analysis/time series analysis.pdf",
-    "Cpp/cstdlib.md",
     "Time series analysis",
-    "Calculus/Integration using trigonometric identities.md",
-    "ML/Linear Regression.md",
-    "DSA/Array Basics.md",
     "Calculus/Pasted image 20261224093254.png",
-    "Calculus/Integration using standard forms.md",
-    "Calculus/u-substitution.md",
-    "Calculus/Integration by parts.md",
-    "Calculus/Integration by partial fractions.md",
-    "Calculus/Implicit differentiation.md",
-    "Calculus/L'Hôpital's rule.md",
-    "Calculus/Parametric differentiation.md",
     "Personal/Math notes for long-term memory.md.tmp.2929254.ef64a27901d7",
     "Personal/Math notes for long-term memory.md.tmp.2929254.3e93af69dba1",
     "Cpp/cstdlib.md.tmp.1640970.ca152bd15d40",
     "Calculus/even_odd_functions.svg",
     "Calculus/Gaussian integral.md.tmp.995741.1666a2b9636f",
-    "Calculus/Change of variables in multiple integrals.md.tmp.995741.25ca1179ce7e",
     "Personal/Pasted image 20261019155928.png",
     "Probability/st_petersburg_paradox.svg",
     "Probability/pmf_vs_pdf.svg",
     "Probability/lotus_two_paths.svg",
-    "Cpp/lvalue_reference_memory.svg",
     "Probability/jacobian_gaussian_scaling.svg",
-    "Probability/Pasted image 20261015225156.png",
-    "Probability/Pasted image 20261017173231.png",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]

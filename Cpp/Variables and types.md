@@ -2,6 +2,8 @@
 
 A variable is a named place for a value. Its type determines what kind of value it can hold and which operations make sense for it.
 
+The values stored in variables can form part of a program's [[Program state]].
+
 ```cpp
 int count{3};
 double temperature{21.5};
@@ -34,6 +36,8 @@ Use `const` when a value should not change after initialization:
 ```cpp
 const int maxAttempts{3};
 ```
+
+For values usable in constant expressions, see [[constexpr]].
 
 Use `auto` when the type is obvious from the starting value:
 
