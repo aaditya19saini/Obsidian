@@ -97,3 +97,5 @@ Then $P(X > 1) = \int_1^{\infty} 2e^{-2x}\,dx = \left[-e^{-2x}\right]_1^{\infty}
 - [[General normal distribution PDF]] — derives the normalizing constant and the general $\mathcal{N}(\mu,\sigma^2)$ density.
 - [[Rayleigh distribution]] — shows how a radial density arises from a two-dimensional Gaussian and circular-ring area.
 - [[Independence]] & [[Conditional probability]] — govern joint factorization and conditional PDFs.
+
+- [[Exponential distribution]] — applies density and area to waiting times.

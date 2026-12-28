@@ -30,15 +30,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cpp/Linking.md",
-                "mode": "source",
+                "file": "Probability/Rayleigh distribution.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Linking"
+              "title": "Rayleigh distribution"
             }
           },
           {
@@ -227,11 +227,12 @@
   },
   "active": "70906aa0f6153d56",
   "lastOpenFiles": [
-    "PPP draft notes.md",
-    "Cpp/constexpr.md",
-    "Cpp/Program state.md",
+    "Probability/Rayleigh distribution.md",
     "Cpp/Input and output.md",
+    "Cpp/constexpr.md",
     "Cpp/Linking.md",
+    "PPP draft notes.md",
+    "Cpp/Program state.md",
     "Pasted image 20261226225633.png",
     "Cpp/Pasted image 20261226220601.png",
     "Cpp/lvalue_reference_memory.svg",
@@ -257,7 +258,6 @@
     "Time series analysis/TMA-1 study guide/10 Differencing and ARIMA.md",
     "Time series analysis/TMA-1 study guide/09 Hannan Rissanen estimation and model selection.md",
     "Time series analysis/TMA-1 study guide/08 ADF and KPSS tests.md",
-    "Time series analysis/TMA-1 study guide/07 ARMA models.md",
     "Time series analysis/TMA-1 study guide",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
     "Time series analysis/time series analysis.pdf",

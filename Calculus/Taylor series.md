@@ -124,3 +124,5 @@ Differentiating term-by-term immediately gives $\cos x = 1 - \frac{x^2}{2!} + \f
 - [[Change of variables in multiple integrals]] — that same linearization is why $|\det J|$ measures local area scaling.
 - [[Expected value]] — uses the $e^x$ series to compute Poisson means and moment generating functions.
 - [[L'Hôpital's rule]] — comparing derivatives gives another way to evaluate limits where the leading terms of two expansions cancel or both functions vanish.
+
+- [[Exponential function]] — introduces the growth and decay of the functions expanded here.
