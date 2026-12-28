@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cpp/constexpr.md",
+                "file": "Cpp/Linking.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "constexpr"
+              "title": "Linking"
             }
           }
         ],
@@ -227,9 +227,11 @@
   },
   "active": "70906aa0f6153d56",
   "lastOpenFiles": [
+    "Cpp/Operators.md",
+    "Cpp/Colon in C++.md",
+    "Cpp/constexpr.md",
     "Probability/Rayleigh distribution.md",
     "Cpp/Input and output.md",
-    "Cpp/constexpr.md",
     "Cpp/Linking.md",
     "PPP draft notes.md",
     "Cpp/Program state.md",
@@ -256,8 +258,6 @@
     "Time series analysis/TMA-1_notes.pdf",
     "Time series analysis/TMA-1 study guide/TMA-1 Study Guide.md",
     "Time series analysis/TMA-1 study guide/10 Differencing and ARIMA.md",
-    "Time series analysis/TMA-1 study guide/09 Hannan Rissanen estimation and model selection.md",
-    "Time series analysis/TMA-1 study guide/08 ADF and KPSS tests.md",
     "Time series analysis/TMA-1 study guide",
     "Time series analysis/Time_Series_Analysis__Unit_1.pdf",
     "Time series analysis/time series analysis.pdf",

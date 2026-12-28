@@ -118,7 +118,7 @@ This syntax can also perform conversions that lose information, such as `int(3.9
 - `&` can mean address-of, bitwise AND, or an lvalue reference declarator. See [[Lvalue references and the reference operator]].
 - `*` can mean multiplication or pointer dereference.
 - `.` accesses a member, as in `person.name`.
-- `?:` selects between two expressions, as in `ready ? 1 : 0`.
+- `?:` selects between two expressions, as in `ready ? 1 : 0`. See [[Colon in C++]] for other uses of `:`.
 
 ## Related notes
 

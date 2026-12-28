@@ -1,6 +1,6 @@
 ﻿# Build and run
 
-C++ source code (`.cpp`) must be compiled into an executable before it can run. The compiler translates source files; the linker joins compiled pieces and libraries into a program.
+C++ source code (`.cpp`) must be compiled into an executable before it can run. The compiler translates source files; [[Linking|the linker]] joins compiled pieces and libraries into a program.
 
 ## Compile a single file
 
