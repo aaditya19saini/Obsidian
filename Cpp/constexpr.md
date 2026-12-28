@@ -43,6 +43,31 @@ int result{square(input)};     // can run at runtime
 A `constexpr` function can be evaluated at compile time when its arguments and operations allow it.
 Calls using runtime input can still work normally. The input examples require `<iostream>`.
 
+## Uses and advantages
+
+### Fixed-size arrays
+
+```cpp
+constexpr int size{5};
+int numbers[size]{}; // five zero-initialized integers
+```
+
+A built-in array's size must be a constant expression in standard C++.
+
+### Catch invalid calculations early
+
+```cpp
+// constexpr int size{10 / 0}; // compilation error
+```
+
+Division by zero cannot produce a valid constant expression, so the compiler rejects this initialization.
+
+### Reduce runtime work and reuse calculations
+
+The compiler must determine the value of a `constexpr` variable during compilation.
+The `square` function above can therefore supply a compile-time value for `nine` and also handle runtime input.
+Ordinary code can also be optimized to do less work at runtime. `constexpr` makes the constant-expression requirement explicit.
+
 ## Common mistakes
 
 - Expecting a `constexpr` variable to accept a value read from `std::cin`.
